@@ -856,6 +856,1444 @@
       "Season 2024 item release"
     ]
   },
+  "Armored Advance": {
+    "name": "Armored Advance",
+    "type": "Boots",
+    "stats": [
+      "Armor",
+      "Flat movement speed"
+    ],
+    "game_modes": [
+      "classic sr 5v5"
+    ],
+    "item_url": "https://wiki.leagueoflegends.com/en-us/Armored_Advance",
+    "img_path": "item_images/armored_advance.png",
+    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Armored_Advance_item.png/40px-Armored_Advance_item.png?3d928",
+    "summary": "Armored Advance is a boots item in League of Legends . It is exclusive to Classic Summoner's Rift 5v5 . Requires completion of the Mid Lane Role Quest to obtain. Once the quest is completed, Plated Steelcaps is upgraded into this item for free. If Plated Steelcaps is in the inventory at the time of quest completion, it is automatically upgraded into these boots.",
+    "page_title": "Armored Advance | League of Legends Wiki",
+    "infobox": {
+      "title": "Armored Advance",
+      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Armored_Advance_item.png?3d928",
+      "Passive": {
+        "rows": [
+          "Unique – Plating : Reduces all incoming basic damage by 10% ( excluding from turret attacks ).",
+          "Unique – Noxian Endurance : Taking physical damage from champions grants you a shield that absorbs 100 – 200 (based on level) (+ 8% bonus health) physical damage for 5 seconds (15 second cooldown)."
+        ]
+      },
+      "Limitations": {
+        "rows": [
+          "Limited to 1 Boots item."
+        ]
+      },
+      "Requirements": {
+        "rows": [
+          "Requires completion of the Mid Lane Role Quest to obtain. Once the quest is completed, Plated Steelcaps is upgraded into this item for free. If Plated Steelcaps is in the inventory at the time of quest completion, it is automatically upgraded into these boots."
+        ],
+        "linked_items": [
+          "Plated Steelcaps",
+          "Plated Steelcaps"
+        ]
+      },
+      "Recipe": {
+        "Cost": "1200",
+        "Sell": "840",
+        "ID": "3174"
+      },
+      "Availability": [
+        "SR 5v5"
+      ],
+      "Menu": {
+        "rows": [
+          "Armor Movement"
+        ]
+      },
+      "Keywords": {
+        "rows": [
+          "boots"
+        ]
+      },
+      "Stats": {
+        "Base": [
+          {
+            "text": "+35 armor",
+            "raw_stat": "Armor",
+            "stat": "Armor"
+          },
+          {
+            "text": "+45 movement speed",
+            "raw_stat": "Movement speed",
+            "stat": "Flat movement speed"
+          }
+        ]
+      }
+    },
+    "body_sections": {
+      "Recipe": {
+        "table": {
+          "text": "Armored Advance 1200 (Special) Plated Steelcaps 1200 ( 600 ) Boots 300 Cloth Armor 300",
+          "items": [
+            "Armored Advance",
+            "Armored Advance",
+            "Plated Steelcaps",
+            "Plated Steelcaps",
+            "Boots",
+            "Boots",
+            "Cloth Armor",
+            "Cloth Armor"
+          ]
+        },
+        "cost_analysis": {
+          "entries": [
+            "35 armor = 700",
+            "45 movement speed = 540",
+            "Total Gold Value = 1240",
+            "Armored Advance's base stats are 103. 33 % gold efficient."
+          ],
+          "total_gold_value": "1240",
+          "gold_efficiency": "103. 33%",
+          "text": "Gold Value 35 armor = 700 45 movement speed = 540 Total Gold Value = 1240 Gold efficiency Armored Advance's base stats are 103. 33 % gold efficient."
+        }
+      },
+      "Cost Analysis": [
+        "Gold Value 35 armor = 700 45 movement speed = 540 Total Gold Value = 1240 Gold efficiency Armored Advance's base stats are 103. 33 % gold efficient."
+      ],
+      "Similar items": [
+        "Chainlaced Crushers",
+        "Crimson Lucidity",
+        "Gunmetal Greaves",
+        "Spellslinger's Shoes",
+        "Swiftmarch",
+        "Randuin's Omen"
+      ]
+    },
+    "categories": [
+      "Boots items",
+      "Armor items",
+      "Movement items",
+      "2025 Annual Cycle item release"
+    ]
+  },
+  "Berserker's Greaves": {
+    "name": "Berserker's Greaves",
+    "type": "Boots",
+    "stats": [
+      "Attack speed",
+      "Flat movement speed"
+    ],
+    "game_modes": [
+      "aram",
+      "classic sr 5v5",
+      "FGM",
+      "FGM"
+    ],
+    "item_url": "https://wiki.leagueoflegends.com/en-us/Berserker%27s_Greaves",
+    "img_path": "item_images/berserker_s_greaves.png",
+    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Berserker%27s_Greaves_item.png/40px-Berserker%27s_Greaves_item.png?eafc6",
+    "summary": "Berserker's Greaves is a boots item in League of Legends .",
+    "page_title": "Berserker's Greaves | League of Legends Wiki",
+    "infobox": {
+      "title": "Berserker's Greaves",
+      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Berserker%27s_Greaves_item.png?eafc6",
+      "Limitations": {
+        "rows": [
+          "Limited to 1 Boots item."
+        ]
+      },
+      "Recipe": {
+        "Cost": "1100",
+        "Sell": "770",
+        "ID": "3006"
+      },
+      "Availability": [
+        "SR 5v5",
+        "HA ARAM",
+        "Nexus Blitz",
+        "Arena"
+      ],
+      "Builds into": {
+        "rows": [
+          "Gunmetal Greaves"
+        ],
+        "linked_items": [
+          "Gunmetal Greaves"
+        ]
+      },
+      "Menu": {
+        "rows": [
+          "Attack Speed Movement"
+        ]
+      },
+      "Keywords": {
+        "rows": [
+          "boots zerker"
+        ]
+      },
+      "Stats": {
+        "Base": [
+          {
+            "text": "+25% attack speed",
+            "raw_stat": "Attack speed",
+            "stat": "Attack speed"
+          },
+          {
+            "text": "+45 movement speed",
+            "raw_stat": "Movement speed",
+            "stat": "Flat movement speed"
+          }
+        ]
+      }
+    },
+    "body_sections": {
+      "Recipe": {
+        "table": {
+          "text": "Berserker's Greaves 1100 ( 300 ) Boots 300 Dagger 250 Dagger 250",
+          "items": [
+            "Berserker's Greaves",
+            "Berserker's Greaves",
+            "Boots",
+            "Boots",
+            "Dagger",
+            "Dagger",
+            "Dagger",
+            "Dagger"
+          ]
+        }
+      },
+      "Builds Into": [
+        "Gunmetal Greaves",
+        "Cost Analysis Gold Value 25% attack speed = 625 45 movement speed = 540 Total Gold Value = 1165 Gold efficiency Berserker's Greaves' base stats are 105. 91 % gold efficient.",
+        "Other media [ edit source ]"
+      ],
+      "Cost Analysis": [
+        "Gold Value 25% attack speed = 625 45 movement speed = 540 Total Gold Value = 1165 Gold efficiency Berserker's Greaves' base stats are 105. 91 % gold efficient."
+      ],
+      "Similar items": [
+        "Boots of Swiftness",
+        "Ionian Boots of Lucidity",
+        "Mercury's Treads",
+        "Plated Steelcaps",
+        "Sorcerer's Shoes"
+      ]
+    },
+    "categories": [
+      "Boots items",
+      "Attack speed items",
+      "Movement items",
+      "Map specific balancing"
+    ]
+  },
+  "Boots": {
+    "name": "Boots",
+    "type": "Boots",
+    "stats": [
+      "Flat movement speed"
+    ],
+    "game_modes": [
+      "aram",
+      "classic sr 5v5",
+      "FGM"
+    ],
+    "item_url": "https://wiki.leagueoflegends.com/en-us/Boots",
+    "img_path": "item_images/boots.png",
+    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Boots_item.png/40px-Boots_item.png?1e048",
+    "summary": "Boots is a boots item in League of Legends .",
+    "page_title": "Boots | League of Legends Wiki",
+    "infobox": {
+      "title": "Boots",
+      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Boots_item.png?1e048",
+      "Limitations": {
+        "rows": [
+          "Limited to 1 Boots item."
+        ]
+      },
+      "Recipe": {
+        "Cost": "300",
+        "Sell": "210",
+        "ID": "1001"
+      },
+      "Availability": [
+        "SR 5v5",
+        "HA ARAM",
+        "Nexus Blitz"
+      ],
+      "Builds into": {
+        "rows": [
+          "Berserker's Greaves Boots of Swiftness Ionian Boots of Lucidity Mercury's Treads Plated Steelcaps Sorcerer's Shoes"
+        ],
+        "linked_items": [
+          "Berserker's Greaves",
+          "Boots of Swiftness",
+          "Ionian Boots of Lucidity",
+          "Mercury's Treads",
+          "Plated Steelcaps",
+          "Sorcerer's Shoes"
+        ]
+      },
+      "Menu": {
+        "rows": [
+          "Movement"
+        ]
+      },
+      "Stats": {
+        "Base": [
+          {
+            "text": "+25 movement speed",
+            "raw_stat": "Movement speed",
+            "stat": "Flat movement speed"
+          }
+        ]
+      }
+    },
+    "body_sections": {
+      "Builds Into": [
+        "Berserker's Greaves Boots of Swiftness Ionian Boots of Lucidity Mercury's Treads Plated Steelcaps Sorcerer's Shoes",
+        "Cost Analysis Gold Value 25 movement speed = 300 Total Gold Value = 300 Gold efficiency Boots is the basic item from which the gold value for the stat movement speed is derived (approximately 12 per point of movement speed).",
+        "Other media [ edit source ]"
+      ],
+      "Cost Analysis": [
+        "Gold Value 25 movement speed = 300 Total Gold Value = 300 Gold efficiency Boots is the basic item from which the gold value for the stat movement speed is derived (approximately 12 per point of movement speed)."
+      ],
+      "Similar items": [
+        "Slightly Magical Boots"
+      ]
+    },
+    "categories": [
+      "Boots items",
+      "Movement items",
+      "Map specific balancing",
+      "Season 2021 item release"
+    ]
+  },
+  "Boots of Swiftness": {
+    "name": "Boots of Swiftness",
+    "type": "Boots",
+    "stats": [
+      "Flat movement speed"
+    ],
+    "game_modes": [
+      "aram",
+      "classic sr 5v5",
+      "FGM",
+      "FGM"
+    ],
+    "item_url": "https://wiki.leagueoflegends.com/en-us/Boots_of_Swiftness",
+    "img_path": "item_images/boots_of_swiftness.png",
+    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Boots_of_Swiftness_item.png/40px-Boots_of_Swiftness_item.png?4f2dc",
+    "summary": "Boots of Swiftness is a boots item in League of Legends .",
+    "page_title": "Boots of Swiftness | League of Legends Wiki",
+    "infobox": {
+      "title": "Boots of Swiftness",
+      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Boots_of_Swiftness_item.png?4f2dc",
+      "Passive": {
+        "rows": [
+          "Unique – Fleetfooted : Gain 25% slow resist ."
+        ]
+      },
+      "Limitations": {
+        "rows": [
+          "Limited to 1 Boots item."
+        ]
+      },
+      "Recipe": {
+        "Cost": "1000",
+        "Sell": "700",
+        "ID": "3009"
+      },
+      "Availability": [
+        "SR 5v5",
+        "HA ARAM",
+        "Nexus Blitz",
+        "Arena"
+      ],
+      "Builds into": {
+        "rows": [
+          "Swiftmarch"
+        ],
+        "linked_items": [
+          "Swiftmarch"
+        ]
+      },
+      "Menu": {
+        "rows": [
+          "Movement"
+        ]
+      },
+      "Keywords": {
+        "rows": [
+          "swifties"
+        ]
+      },
+      "Stats": {
+        "Base": [
+          {
+            "text": "+55 movement speed",
+            "raw_stat": "Movement speed",
+            "stat": "Flat movement speed"
+          }
+        ]
+      }
+    },
+    "body_sections": {
+      "Recipe": {
+        "table": {
+          "text": "Boots of Swiftness 1000 ( 700 ) Boots 300",
+          "items": [
+            "Boots of Swiftness",
+            "Boots of Swiftness",
+            "Boots",
+            "Boots"
+          ]
+        }
+      },
+      "Builds Into": [
+        "Swiftmarch",
+        "Cost Analysis Gold Value 55 movement speed = 660 Total Gold Value = 660 Gold efficiency Boots of Swiftness' base stats are 66% gold efficient.",
+        "Other media [ edit source ]"
+      ],
+      "Cost Analysis": [
+        "Gold Value 55 movement speed = 660 Total Gold Value = 660 Gold efficiency Boots of Swiftness' base stats are 66% gold efficient."
+      ],
+      "Similar items": [
+        "Berserker's Greaves",
+        "Ionian Boots of Lucidity",
+        "Mercury's Treads",
+        "Plated Steelcaps",
+        "Sorcerer's Shoes",
+        "Dead Man's Plate"
+      ]
+    },
+    "categories": [
+      "Boots items",
+      "Movement items",
+      "Map specific balancing"
+    ]
+  },
+  "Chainlaced Crushers": {
+    "name": "Chainlaced Crushers",
+    "type": "Boots",
+    "stats": [
+      "Magic resistance",
+      "Flat movement speed",
+      "Tenacity"
+    ],
+    "game_modes": [
+      "classic sr 5v5"
+    ],
+    "item_url": "https://wiki.leagueoflegends.com/en-us/Chainlaced_Crushers",
+    "img_path": "item_images/chainlaced_crushers.png",
+    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Chainlaced_Crushers_item.png/40px-Chainlaced_Crushers_item.png?c0063",
+    "summary": "Chainlaced Crushers is a boots item in League of Legends . It is exclusive to Classic Summoner's Rift 5v5 . Requires completion of the Mid Lane Role Quest to obtain. Once the quest is completed, Mercury's Treads is upgraded into this item for free. If Mercury's Treads is in the inventory at the time of quest completion, it is automatically upgraded into these boots.",
+    "page_title": "Chainlaced Crushers | League of Legends Wiki",
+    "infobox": {
+      "title": "Chainlaced Crushers",
+      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Chainlaced_Crushers_item.png?c0063",
+      "Passive": {
+        "rows": [
+          "Unique – Noxian Persistence : Taking magic damage from champions grants you a shield that absorbs 100 – 200 (based on level) (+ 8% bonus health) magic damage for 5 seconds (15 second cooldown)."
+        ]
+      },
+      "Limitations": {
+        "rows": [
+          "Limited to 1 Boots item."
+        ]
+      },
+      "Requirements": {
+        "rows": [
+          "Requires completion of the Mid Lane Role Quest to obtain. Once the quest is completed, Mercury's Treads is upgraded into this item for free. If Mercury's Treads is in the inventory at the time of quest completion, it is automatically upgraded into these boots."
+        ],
+        "linked_items": [
+          "Mercury's Treads",
+          "Mercury's Treads"
+        ]
+      },
+      "Recipe": {
+        "Cost": "1250",
+        "Sell": "875",
+        "ID": "3173"
+      },
+      "Availability": [
+        "SR 5v5"
+      ],
+      "Menu": {
+        "rows": [
+          "Magic Resistance Movement"
+        ]
+      },
+      "Keywords": {
+        "rows": [
+          "boots"
+        ]
+      },
+      "Stats": {
+        "Base": [
+          {
+            "text": "+30 magic resistance",
+            "raw_stat": "Magic resistance",
+            "stat": "Magic resistance"
+          },
+          {
+            "text": "+45 movement speed",
+            "raw_stat": "Movement speed",
+            "stat": "Flat movement speed"
+          },
+          {
+            "text": "+30% tenacity",
+            "raw_stat": "Tenacity",
+            "stat": "Tenacity"
+          }
+        ]
+      }
+    },
+    "body_sections": {
+      "Recipe": {
+        "table": {
+          "text": "Chainlaced Crushers 1250 (Special) Mercury's Treads 1250 ( 550 ) Boots 300 Null-Magic Mantle 400",
+          "items": [
+            "Chainlaced Crushers",
+            "Chainlaced Crushers",
+            "Mercury's Treads",
+            "Mercury's Treads",
+            "Boots",
+            "Boots",
+            "Null-Magic Mantle",
+            "Null-Magic Mantle"
+          ]
+        },
+        "cost_analysis": {
+          "entries": [
+            "30 magic resistance = 600",
+            "45 movement speed = 540",
+            "30% tenacity = 0",
+            "Total Gold Value = 1140",
+            "Chainlaced Crushers' base stats are 91. 2 % gold efficient."
+          ],
+          "total_gold_value": "1140",
+          "gold_efficiency": "91. 2%",
+          "text": "Gold Value 30 magic resistance = 600 45 movement speed = 540 30% tenacity = 0 Total Gold Value = 1140 Gold efficiency Chainlaced Crushers' base stats are 91. 2 % gold efficient."
+        }
+      },
+      "Cost Analysis": [
+        "Gold Value 30 magic resistance = 600 45 movement speed = 540 30% tenacity = 0 Total Gold Value = 1140 Gold efficiency Chainlaced Crushers' base stats are 91. 2 % gold efficient."
+      ],
+      "Similar items": [
+        "Armored Advance",
+        "Crimson Lucidity",
+        "Gunmetal Greaves",
+        "Spellslinger's Shoes",
+        "Swiftmarch"
+      ]
+    },
+    "categories": [
+      "Boots items",
+      "Magic resistance items",
+      "Movement items",
+      "Tenacity items",
+      "2025 Annual Cycle item release"
+    ]
+  },
+  "Crimson Lucidity": {
+    "name": "Crimson Lucidity",
+    "type": "Boots",
+    "stats": [
+      "Ability haste",
+      "Flat movement speed"
+    ],
+    "game_modes": [
+      "classic sr 5v5"
+    ],
+    "item_url": "https://wiki.leagueoflegends.com/en-us/Crimson_Lucidity",
+    "img_path": "item_images/crimson_lucidity.png",
+    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Crimson_Lucidity_item.png/40px-Crimson_Lucidity_item.png?ff157",
+    "summary": "Crimson Lucidity is a boots item in League of Legends . It is exclusive to Classic Summoner's Rift 5v5 . Requires completion of the Mid Lane Role Quest to obtain. Once the quest is completed, Ionian Boots of Lucidity is upgraded into this item for free. If Ionian Boots of Lucidity is in the inventory at the time of quest completion, it is automatically upgraded into these boots.",
+    "page_title": "Crimson Lucidity | League of Legends Wiki",
+    "infobox": {
+      "title": "Crimson Lucidity",
+      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Crimson_Lucidity_item.png?ff157",
+      "Passive": {
+        "rows": [
+          "Unique – Ionian Lucidity : Gain 20 summoner spell haste .",
+          "Unique – Noxian Haste : Healing , shielding or buffing an ally, damaging abilities against champions, and using summoner spells grants you ( 10% / 8% ) bonus movement speed for 4 seconds. This can be triggered from the same cast instance only once every 4 seconds."
+        ]
+      },
+      "Limitations": {
+        "rows": [
+          "Limited to 1 Boots item."
+        ]
+      },
+      "Requirements": {
+        "rows": [
+          "Requires completion of the Mid Lane Role Quest to obtain. Once the quest is completed, Ionian Boots of Lucidity is upgraded into this item for free. If Ionian Boots of Lucidity is in the inventory at the time of quest completion, it is automatically upgraded into these boots."
+        ],
+        "linked_items": [
+          "Ionian Boots of Lucidity",
+          "Ionian Boots of Lucidity"
+        ]
+      },
+      "Recipe": {
+        "Cost": "900",
+        "Sell": "630",
+        "ID": "3171"
+      },
+      "Availability": [
+        "SR 5v5"
+      ],
+      "Menu": {
+        "rows": [
+          "Ability Haste Movement"
+        ]
+      },
+      "Keywords": {
+        "rows": [
+          "boots"
+        ]
+      },
+      "Stats": {
+        "Base": [
+          {
+            "text": "+20 ability haste",
+            "raw_stat": "Ability haste",
+            "stat": "Ability haste"
+          },
+          {
+            "text": "+45 movement speed",
+            "raw_stat": "Movement speed",
+            "stat": "Flat movement speed"
+          }
+        ]
+      }
+    },
+    "body_sections": {
+      "Recipe": {
+        "table": {
+          "text": "Crimson Lucidity 900 (Special) Ionian Boots of Lucidity 900 ( 350 ) Boots 300 Glowing Mote 250",
+          "items": [
+            "Crimson Lucidity",
+            "Crimson Lucidity",
+            "Ionian Boots of Lucidity",
+            "Ionian Boots of Lucidity",
+            "Boots",
+            "Boots",
+            "Glowing Mote",
+            "Glowing Mote"
+          ]
+        },
+        "cost_analysis": {
+          "entries": [
+            "20 ability haste = 1000",
+            "45 movement speed = 540",
+            "Total Gold Value = 1540",
+            "Crimson Lucidity's base stats are 171. 11 % gold efficient."
+          ],
+          "total_gold_value": "1540",
+          "gold_efficiency": "171. 11%",
+          "text": "Gold Value 20 ability haste = 1000 45 movement speed = 540 Total Gold Value = 1540 Gold efficiency Crimson Lucidity's base stats are 171. 11 % gold efficient."
+        }
+      },
+      "Cost Analysis": [
+        "Gold Value 20 ability haste = 1000 45 movement speed = 540 Total Gold Value = 1540 Gold efficiency Crimson Lucidity's base stats are 171. 11 % gold efficient."
+      ],
+      "Similar items": [
+        "Armored Advance",
+        "Chainlaced Crushers",
+        "Forever Forward",
+        "Gunmetal Greaves",
+        "Spellslinger's Shoes",
+        "Swiftmarch"
+      ]
+    },
+    "categories": [
+      "Boots items",
+      "Ability haste items",
+      "Movement items",
+      "2025 Annual Cycle item release"
+    ]
+  },
+  "Gunmetal Greaves": {
+    "name": "Gunmetal Greaves",
+    "type": "Boots",
+    "stats": [
+      "Attack speed",
+      "Flat movement speed",
+      "Life steal"
+    ],
+    "game_modes": [
+      "classic sr 5v5"
+    ],
+    "item_url": "https://wiki.leagueoflegends.com/en-us/Gunmetal_Greaves",
+    "img_path": "item_images/gunmetal_greaves.png",
+    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Gunmetal_Greaves_item.png/40px-Gunmetal_Greaves_item.png?f5849",
+    "summary": "Gunmetal Greaves is a boots item in League of Legends . It is exclusive to Classic Summoner's Rift 5v5 . Requires completion of the Mid Lane Role Quest to obtain. Once the quest is completed, Berserker's Greaves is upgraded into this item for free. If Berserker's Greaves is in the inventory at the time of quest completion, it is automatically upgraded into these boots.",
+    "page_title": "Gunmetal Greaves | League of Legends Wiki",
+    "infobox": {
+      "title": "Gunmetal Greaves",
+      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Gunmetal_Greaves_item.png?f5849",
+      "Limitations": {
+        "rows": [
+          "Limited to 1 Boots item."
+        ]
+      },
+      "Requirements": {
+        "rows": [
+          "Requires completion of the Mid Lane Role Quest to obtain. Once the quest is completed, Berserker's Greaves is upgraded into this item for free. If Berserker's Greaves is in the inventory at the time of quest completion, it is automatically upgraded into these boots."
+        ],
+        "linked_items": [
+          "Berserker's Greaves",
+          "Berserker's Greaves"
+        ]
+      },
+      "Recipe": {
+        "Cost": "1100",
+        "Sell": "770",
+        "ID": "3172"
+      },
+      "Availability": [
+        "SR 5v5"
+      ],
+      "Menu": {
+        "rows": [
+          "Attack Speed Movement Life Steal & Vamp"
+        ]
+      },
+      "Keywords": {
+        "rows": [
+          "boots"
+        ]
+      },
+      "Stats": {
+        "Base": [
+          {
+            "text": "+40% attack speed",
+            "raw_stat": "Attack speed",
+            "stat": "Attack speed"
+          },
+          {
+            "text": "+45 movement speed",
+            "raw_stat": "Movement speed",
+            "stat": "Flat movement speed"
+          },
+          {
+            "text": "+5% life steal",
+            "raw_stat": "Life steal",
+            "stat": "Life steal"
+          }
+        ]
+      }
+    },
+    "body_sections": {
+      "Recipe": {
+        "table": {
+          "text": "Gunmetal Greaves 1100 (Special) Berserker's Greaves 1100 ( 300 ) Boots 300 Dagger 250 Dagger 250",
+          "items": [
+            "Gunmetal Greaves",
+            "Gunmetal Greaves",
+            "Berserker's Greaves",
+            "Berserker's Greaves",
+            "Boots",
+            "Boots",
+            "Dagger",
+            "Dagger",
+            "Dagger",
+            "Dagger"
+          ]
+        },
+        "cost_analysis": {
+          "entries": [
+            "40% attack speed = 1000",
+            "45 movement speed = 540",
+            "5% life steal = 267. 75",
+            "Total Gold Value = 1807. 75",
+            "Gunmetal Greaves' base stats are 164. 34 % gold efficient."
+          ],
+          "total_gold_value": "1807. 75",
+          "gold_efficiency": "164. 34%",
+          "text": "Gold Value 40% attack speed = 1000 45 movement speed = 540 5% life steal = 267. 75 Total Gold Value = 1807. 75 Gold efficiency Gunmetal Greaves' base stats are 164. 34 % gold efficient."
+        }
+      },
+      "Cost Analysis": [
+        "Gold Value 40% attack speed = 1000 45 movement speed = 540 5% life steal = 267. 75 Total Gold Value = 1807. 75 Gold efficiency Gunmetal Greaves' base stats are 164. 34 % gold efficient."
+      ],
+      "Similar items": [
+        "Armored Advance",
+        "Chainlaced Crushers",
+        "Crimson Lucidity",
+        "Spellslinger's Shoes",
+        "Swiftmarch"
+      ]
+    },
+    "categories": [
+      "Boots items",
+      "Attack speed items",
+      "Life steal items",
+      "Movement items",
+      "2025 Annual Cycle item release"
+    ]
+  },
+  "Ionian Boots of Lucidity": {
+    "name": "Ionian Boots of Lucidity",
+    "type": "Boots",
+    "stats": [
+      "Ability haste",
+      "Flat movement speed"
+    ],
+    "game_modes": [
+      "aram",
+      "classic sr 5v5",
+      "FGM",
+      "FGM"
+    ],
+    "item_url": "https://wiki.leagueoflegends.com/en-us/Ionian_Boots_of_Lucidity",
+    "img_path": "item_images/ionian_boots_of_lucidity.png",
+    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Ionian_Boots_of_Lucidity_item.png/40px-Ionian_Boots_of_Lucidity_item.png?fc7aa",
+    "summary": "Ionian Boots of Lucidity is a boots item in League of Legends .",
+    "page_title": "Ionian Boots of Lucidity | League of Legends Wiki",
+    "infobox": {
+      "title": "Ionian Boots of Lucidity",
+      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Ionian_Boots_of_Lucidity_item.png?fc7aa",
+      "Passive": {
+        "rows": [
+          "Unique – Ionian Insight : Gain 10 summoner spell haste ."
+        ]
+      },
+      "Limitations": {
+        "rows": [
+          "Limited to 1 Boots item."
+        ]
+      },
+      "Recipe": {
+        "Cost": "900",
+        "Sell": "630",
+        "ID": "3158"
+      },
+      "Availability": [
+        "SR 5v5",
+        "HA ARAM",
+        "Nexus Blitz",
+        "Arena"
+      ],
+      "Builds into": {
+        "rows": [
+          "Crimson Lucidity"
+        ],
+        "linked_items": [
+          "Crimson Lucidity"
+        ]
+      },
+      "Menu": {
+        "rows": [
+          "Ability Haste Movement"
+        ]
+      },
+      "Stats": {
+        "Base": [
+          {
+            "text": "+10 ability haste",
+            "raw_stat": "Ability haste",
+            "stat": "Ability haste"
+          },
+          {
+            "text": "+45 movement speed",
+            "raw_stat": "Movement speed",
+            "stat": "Flat movement speed"
+          }
+        ]
+      }
+    },
+    "body_sections": {
+      "Recipe": {
+        "table": {
+          "text": "Ionian Boots of Lucidity 900 ( 350 ) Boots 300 Glowing Mote 250",
+          "items": [
+            "Ionian Boots of Lucidity",
+            "Ionian Boots of Lucidity",
+            "Boots",
+            "Boots",
+            "Glowing Mote",
+            "Glowing Mote"
+          ]
+        }
+      },
+      "Builds Into": [
+        "Crimson Lucidity",
+        "Cost Analysis Gold Value 10 ability haste = 500 45 movement speed = 540 Total Gold Value = 1040 Gold efficiency Ionian Boots of Lucidity's base stats are 115. 56 % gold efficient.",
+        "Other media [ edit source ]"
+      ],
+      "Cost Analysis": [
+        "Gold Value 10 ability haste = 500 45 movement speed = 540 Total Gold Value = 1040 Gold efficiency Ionian Boots of Lucidity's base stats are 115. 56 % gold efficient."
+      ],
+      "Similar items": [
+        "Berserker's Greaves",
+        "Boots of Swiftness",
+        "Mercury's Treads",
+        "Plated Steelcaps",
+        "Sorcerer's Shoes"
+      ]
+    },
+    "categories": [
+      "Boots items",
+      "Ability haste items",
+      "Movement items",
+      "Map specific balancing"
+    ]
+  },
+  "Mercury's Treads": {
+    "name": "Mercury's Treads",
+    "type": "Boots",
+    "stats": [
+      "Magic resistance",
+      "Flat movement speed",
+      "Tenacity"
+    ],
+    "game_modes": [
+      "aram",
+      "classic sr 5v5",
+      "FGM",
+      "FGM"
+    ],
+    "item_url": "https://wiki.leagueoflegends.com/en-us/Mercury%27s_Treads",
+    "img_path": "item_images/mercury_s_treads.png",
+    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Mercury%27s_Treads_item.png/40px-Mercury%27s_Treads_item.png?c2c57",
+    "summary": "Mercury's Treads is a boots item in League of Legends .",
+    "page_title": "Mercury's Treads | League of Legends Wiki",
+    "infobox": {
+      "title": "Mercury's Treads",
+      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Mercury%27s_Treads_item.png?c2c57",
+      "Limitations": {
+        "rows": [
+          "Limited to 1 Boots item."
+        ]
+      },
+      "Recipe": {
+        "Cost": "1250",
+        "Sell": "875",
+        "ID": "3111"
+      },
+      "Availability": [
+        "SR 5v5",
+        "HA ARAM",
+        "Nexus Blitz",
+        "Arena"
+      ],
+      "Builds into": {
+        "rows": [
+          "Chainlaced Crushers"
+        ],
+        "linked_items": [
+          "Chainlaced Crushers"
+        ]
+      },
+      "Menu": {
+        "rows": [
+          "Magic Resistance Movement"
+        ]
+      },
+      "Keywords": {
+        "rows": [
+          "boots mercs"
+        ]
+      },
+      "Stats": {
+        "Base": [
+          {
+            "text": "+20 magic resistance",
+            "raw_stat": "Magic resistance",
+            "stat": "Magic resistance"
+          },
+          {
+            "text": "+45 movement speed",
+            "raw_stat": "Movement speed",
+            "stat": "Flat movement speed"
+          },
+          {
+            "text": "+30% tenacity",
+            "raw_stat": "Tenacity",
+            "stat": "Tenacity"
+          }
+        ]
+      }
+    },
+    "body_sections": {
+      "Recipe": {
+        "table": {
+          "text": "Mercury's Treads 1250 ( 550 ) Boots 300 Null-Magic Mantle 400",
+          "items": [
+            "Mercury's Treads",
+            "Mercury's Treads",
+            "Boots",
+            "Boots",
+            "Null-Magic Mantle",
+            "Null-Magic Mantle"
+          ]
+        }
+      },
+      "Builds Into": [
+        "Chainlaced Crushers",
+        "Cost Analysis Gold Value 20 magic resistance = 400 45 movement speed = 540 30% tenacity = 0 Total Gold Value = 940 Gold efficiency Mercury's Treads' base stats are 75. 2 % gold efficient.",
+        "Other media [ edit source ]"
+      ],
+      "Cost Analysis": [
+        "Gold Value 20 magic resistance = 400 45 movement speed = 540 30% tenacity = 0 Total Gold Value = 940 Gold efficiency Mercury's Treads' base stats are 75. 2 % gold efficient."
+      ],
+      "Similar items": [
+        "Berserker's Greaves",
+        "Boots of Swiftness",
+        "Ionian Boots of Lucidity",
+        "Plated Steelcaps",
+        "Sorcerer's Shoes",
+        "Sterak's Gage",
+        "Wit's End",
+        "Endless Hunger"
+      ]
+    },
+    "categories": [
+      "Boots items",
+      "Magic resistance items",
+      "Movement items",
+      "Tenacity items",
+      "Map specific balancing"
+    ]
+  },
+  "Plated Steelcaps": {
+    "name": "Plated Steelcaps",
+    "type": "Boots",
+    "stats": [
+      "Armor",
+      "Flat movement speed"
+    ],
+    "game_modes": [
+      "aram",
+      "classic sr 5v5",
+      "FGM",
+      "FGM"
+    ],
+    "item_url": "https://wiki.leagueoflegends.com/en-us/Plated_Steelcaps",
+    "img_path": "item_images/plated_steelcaps.png",
+    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Plated_Steelcaps_item.png/40px-Plated_Steelcaps_item.png?26af3",
+    "summary": "Plated Steelcaps is a boots item in League of Legends .",
+    "page_title": "Plated Steelcaps | League of Legends Wiki",
+    "infobox": {
+      "title": "Plated Steelcaps",
+      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Plated_Steelcaps_item.png?26af3",
+      "Passive": {
+        "rows": [
+          "Unique – Plating : Reduces all incoming basic damage by 10% ( excluding from turret attacks )."
+        ]
+      },
+      "Limitations": {
+        "rows": [
+          "Limited to 1 Boots item."
+        ]
+      },
+      "Recipe": {
+        "Cost": "1200",
+        "Sell": "840",
+        "ID": "3047"
+      },
+      "Availability": [
+        "SR 5v5",
+        "HA ARAM",
+        "Nexus Blitz",
+        "Arena"
+      ],
+      "Builds into": {
+        "rows": [
+          "Armored Advance"
+        ],
+        "linked_items": [
+          "Armored Advance"
+        ]
+      },
+      "Menu": {
+        "rows": [
+          "Armor Movement"
+        ]
+      },
+      "Keywords": {
+        "rows": [
+          "boots ninja tabi"
+        ]
+      },
+      "Stats": {
+        "Base": [
+          {
+            "text": "+25 armor",
+            "raw_stat": "Armor",
+            "stat": "Armor"
+          },
+          {
+            "text": "+45 movement speed",
+            "raw_stat": "Movement speed",
+            "stat": "Flat movement speed"
+          }
+        ]
+      }
+    },
+    "body_sections": {
+      "Recipe": {
+        "table": {
+          "text": "Plated Steelcaps 1200 ( 600 ) Boots 300 Cloth Armor 300",
+          "items": [
+            "Plated Steelcaps",
+            "Plated Steelcaps",
+            "Boots",
+            "Boots",
+            "Cloth Armor",
+            "Cloth Armor"
+          ]
+        }
+      },
+      "Builds Into": [
+        "Armored Advance",
+        "Cost Analysis Gold Value 25 armor = 500 45 movement speed = 540 Total Gold Value = 1040 Gold efficiency Plated Steelcaps' base stats are 86. 67 % gold efficient.",
+        "Other media [ edit source ]"
+      ],
+      "Cost Analysis": [
+        "Gold Value 25 armor = 500 45 movement speed = 540 Total Gold Value = 1040 Gold efficiency Plated Steelcaps' base stats are 86. 67 % gold efficient."
+      ],
+      "Similar items": [
+        "Berserker's Greaves",
+        "Boots of Swiftness",
+        "Ionian Boots of Lucidity",
+        "Mercury's Treads",
+        "Sorcerer's Shoes",
+        "Randuin's Omen"
+      ]
+    },
+    "categories": [
+      "Boots items",
+      "Armor items",
+      "Movement items",
+      "Map specific balancing",
+      "Season 2021 item release"
+    ]
+  },
+  "Sorcerer's Shoes": {
+    "name": "Sorcerer's Shoes",
+    "type": "Boots",
+    "stats": [
+      "Flat magic penetration",
+      "Flat movement speed"
+    ],
+    "game_modes": [
+      "aram",
+      "classic sr 5v5",
+      "FGM",
+      "FGM"
+    ],
+    "item_url": "https://wiki.leagueoflegends.com/en-us/Sorcerer%27s_Shoes",
+    "img_path": "item_images/sorcerer_s_shoes.png",
+    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Sorcerer%27s_Shoes_item.png/40px-Sorcerer%27s_Shoes_item.png?41120",
+    "summary": "Sorcerer's Shoes is a boots item in League of Legends .",
+    "page_title": "Sorcerer's Shoes | League of Legends Wiki",
+    "infobox": {
+      "title": "Sorcerer's Shoes",
+      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Sorcerer%27s_Shoes_item.png?41120",
+      "Limitations": {
+        "rows": [
+          "Limited to 1 Boots item."
+        ]
+      },
+      "Recipe": {
+        "Cost": "1100",
+        "Sell": "770",
+        "ID": "3020"
+      },
+      "Availability": [
+        "SR 5v5",
+        "HA ARAM",
+        "Nexus Blitz",
+        "Arena"
+      ],
+      "Builds into": {
+        "rows": [
+          "Spellslinger's Shoes"
+        ],
+        "linked_items": [
+          "Spellslinger's Shoes"
+        ]
+      },
+      "Menu": {
+        "rows": [
+          "Magic Penetration Movement"
+        ]
+      },
+      "Keywords": {
+        "rows": [
+          "boots sorcs"
+        ]
+      },
+      "Stats": {
+        "Base": [
+          {
+            "text": "+12 magic penetration",
+            "raw_stat": "Magic penetration",
+            "stat": "Flat magic penetration"
+          },
+          {
+            "text": "+45 movement speed",
+            "raw_stat": "Movement speed",
+            "stat": "Flat movement speed"
+          }
+        ]
+      }
+    },
+    "body_sections": {
+      "Recipe": {
+        "table": {
+          "text": "Sorcerer's Shoes 1100 ( 800 ) Boots 300",
+          "items": [
+            "Sorcerer's Shoes",
+            "Sorcerer's Shoes",
+            "Boots",
+            "Boots"
+          ]
+        }
+      },
+      "Builds Into": [
+        "Spellslinger's Shoes",
+        "Cost Analysis Gold Value 45 movement speed = 540 12 magic penetration = 560 Total Gold Value = 1100 Gold efficiency Although not a basic item , Sorcerer's Shoes is the item from which the gold value for the stat magic penetration is derived (approximately 46. 67 per point of magic penetration).",
+        "Other media [ edit source ]"
+      ],
+      "Cost Analysis": [
+        "Gold Value 45 movement speed = 540 12 magic penetration = 560 Total Gold Value = 1100 Gold efficiency Although not a basic item , Sorcerer's Shoes is the item from which the gold value for the stat magic penetration is derived (approximately 46. 67 per point of magic penetration)."
+      ],
+      "Similar items": [
+        "Berserker's Greaves",
+        "Boots of Swiftness",
+        "Ionian Boots of Lucidity",
+        "Mercury's Treads",
+        "Plated Steelcaps",
+        "Shadowflame",
+        "Stormsurge"
+      ]
+    },
+    "categories": [
+      "Boots items",
+      "Magic penetration items",
+      "Movement items",
+      "Map specific balancing"
+    ]
+  },
+  "Spellslinger's Shoes": {
+    "name": "Spellslinger's Shoes",
+    "type": "Boots",
+    "stats": [
+      "Percentage magic penetration",
+      "Flat magic penetration",
+      "Flat movement speed"
+    ],
+    "game_modes": [
+      "classic sr 5v5"
+    ],
+    "item_url": "https://wiki.leagueoflegends.com/en-us/Spellslinger%27s_Shoes",
+    "img_path": "item_images/spellslinger_s_shoes.png",
+    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Spellslinger%27s_Shoes_item.png/40px-Spellslinger%27s_Shoes_item.png?34992",
+    "summary": "Spellslinger's Shoes is a boots item in League of Legends . It is exclusive to Classic Summoner's Rift 5v5 . Requires completion of the Mid Lane Role Quest to obtain. Once the quest is completed, Sorcerer's Shoes is upgraded into this item for free. If Sorcerer's Shoes is in the inventory at the time of quest completion, it is automatically upgraded into these boots.",
+    "page_title": "Spellslinger's Shoes | League of Legends Wiki",
+    "infobox": {
+      "title": "Spellslinger's Shoes",
+      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Spellslinger%27s_Shoes_item.png?34992",
+      "Limitations": {
+        "rows": [
+          "Limited to 1 Boots item."
+        ]
+      },
+      "Requirements": {
+        "rows": [
+          "Requires completion of the Mid Lane Role Quest to obtain. Once the quest is completed, Sorcerer's Shoes is upgraded into this item for free. If Sorcerer's Shoes is in the inventory at the time of quest completion, it is automatically upgraded into these boots."
+        ],
+        "linked_items": [
+          "Sorcerer's Shoes",
+          "Sorcerer's Shoes"
+        ]
+      },
+      "Recipe": {
+        "Cost": "1100",
+        "Sell": "770",
+        "ID": "3175"
+      },
+      "Availability": [
+        "SR 5v5"
+      ],
+      "Menu": {
+        "rows": [
+          "Magic Penetration Movement"
+        ]
+      },
+      "Keywords": {
+        "rows": [
+          "boots"
+        ]
+      },
+      "Stats": {
+        "Base": [
+          {
+            "text": "+8% magic penetration",
+            "raw_stat": "Magic penetration",
+            "stat": "Percentage magic penetration"
+          },
+          {
+            "text": "+18 magic penetration",
+            "raw_stat": "Magic penetration",
+            "stat": "Flat magic penetration"
+          },
+          {
+            "text": "+45 movement speed",
+            "raw_stat": "Movement speed",
+            "stat": "Flat movement speed"
+          }
+        ]
+      }
+    },
+    "body_sections": {
+      "Recipe": {
+        "table": {
+          "text": "Spellslinger's Shoes 1100 (Special) Sorcerer's Shoes 1100 ( 800 ) Boots 300",
+          "items": [
+            "Spellslinger's Shoes",
+            "Spellslinger's Shoes",
+            "Sorcerer's Shoes",
+            "Sorcerer's Shoes",
+            "Boots",
+            "Boots"
+          ]
+        },
+        "cost_analysis": {
+          "entries": [
+            "45 movement speed = 540",
+            "8% magic penetration = 369. 2",
+            "18 magic penetration = 840",
+            "Total Gold Value = 1749. 2",
+            "Spellslinger's Shoes' base stats are 159. 02 % gold efficient."
+          ],
+          "total_gold_value": "1749. 2",
+          "gold_efficiency": "159. 02%",
+          "text": "Gold Value 45 movement speed = 540 8% magic penetration = 369. 2 18 magic penetration = 840 Total Gold Value = 1749. 2 Gold efficiency Spellslinger's Shoes' base stats are 159. 02 % gold efficient."
+        }
+      },
+      "Cost Analysis": [
+        "Gold Value 45 movement speed = 540 8% magic penetration = 369. 2 18 magic penetration = 840 Total Gold Value = 1749. 2 Gold efficiency Spellslinger's Shoes' base stats are 159. 02 % gold efficient."
+      ],
+      "Similar items": [
+        "Armored Advance",
+        "Chainlaced Crushers",
+        "Crimson Lucidity",
+        "Gunmetal Greaves",
+        "Swiftmarch"
+      ]
+    },
+    "categories": [
+      "Boots items",
+      "Magic penetration items",
+      "Movement items",
+      "2025 Annual Cycle item release"
+    ]
+  },
+  "Swiftmarch": {
+    "name": "Swiftmarch",
+    "type": "Boots",
+    "stats": [
+      "Flat movement speed"
+    ],
+    "game_modes": [
+      "classic sr 5v5"
+    ],
+    "item_url": "https://wiki.leagueoflegends.com/en-us/Swiftmarch",
+    "img_path": "item_images/swiftmarch.png",
+    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Swiftmarch_item.png/40px-Swiftmarch_item.png?50274",
+    "summary": "Swiftmarch is a boots item in League of Legends . It is exclusive to Classic Summoner's Rift 5v5 . Requires completion of the Mid Lane Role Quest to obtain. Once the quest is completed, Boots of Swiftness is upgraded into this item for free. If Boots of Swiftness is in the inventory at the time of quest completion, it is automatically upgraded into these boots.",
+    "page_title": "Swiftmarch | League of Legends Wiki",
+    "infobox": {
+      "title": "Swiftmarch",
+      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Swiftmarch_item.png?50274",
+      "Passive": {
+        "rows": [
+          "Unique – Fleetfooted : Gain 40% slow resist .",
+          "Unique – Noxian Fervor : Gain adaptive force equal to 5% of your total movement speed ."
+        ]
+      },
+      "Limitations": {
+        "rows": [
+          "Limited to 1 Boots item."
+        ]
+      },
+      "Requirements": {
+        "rows": [
+          "Requires completion of the Mid Lane Role Quest to obtain. Once the quest is completed, Boots of Swiftness is upgraded into this item for free. If Boots of Swiftness is in the inventory at the time of quest completion, it is automatically upgraded into these boots."
+        ],
+        "linked_items": [
+          "Boots of Swiftness",
+          "Boots of Swiftness"
+        ]
+      },
+      "Recipe": {
+        "Cost": "1000",
+        "Sell": "700",
+        "ID": "3170"
+      },
+      "Availability": [
+        "SR 5v5"
+      ],
+      "Menu": {
+        "rows": [
+          "Movement"
+        ]
+      },
+      "Keywords": {
+        "rows": [
+          "boots"
+        ]
+      },
+      "Stats": {
+        "Base": [
+          {
+            "text": "+65 movement speed",
+            "raw_stat": "Movement speed",
+            "stat": "Flat movement speed"
+          }
+        ]
+      }
+    },
+    "body_sections": {
+      "Recipe": {
+        "table": {
+          "text": "Swiftmarch 1000 (Special) Boots of Swiftness 1000 ( 700 ) Boots 300",
+          "items": [
+            "Swiftmarch",
+            "Swiftmarch",
+            "Boots of Swiftness",
+            "Boots of Swiftness",
+            "Boots",
+            "Boots"
+          ]
+        },
+        "cost_analysis": {
+          "entries": [
+            "65 movement speed = 780",
+            "Total Gold Value = 780",
+            "Swiftmarch's base stats are 78% gold efficient."
+          ],
+          "total_gold_value": "780",
+          "gold_efficiency": "78%",
+          "text": "Gold Value 65 movement speed = 780 Total Gold Value = 780 Gold efficiency Swiftmarch's base stats are 78% gold efficient."
+        }
+      },
+      "Cost Analysis": [
+        "Gold Value 65 movement speed = 780 Total Gold Value = 780 Gold efficiency Swiftmarch's base stats are 78% gold efficient."
+      ],
+      "Similar items": [
+        "Armored Advance",
+        "Chainlaced Crushers",
+        "Crimson Lucidity",
+        "Gunmetal Greaves",
+        "Spellslinger's Shoes"
+      ]
+    },
+    "categories": [
+      "Boots items",
+      "Movement items",
+      "2025 Annual Cycle item release"
+    ]
+  },
   "Amplifying Tome": {
     "name": "Amplifying Tome",
     "type": "Basic items",
@@ -11382,7 +12820,8 @@
     "stats": [
       "Attack damage",
       "Omnivamp",
-      "Tenacity"
+      "Tenacity",
+      "Ability haste"
     ],
     "game_modes": [
       "aram",

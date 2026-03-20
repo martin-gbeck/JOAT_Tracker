@@ -14,9 +14,10 @@ ITEMS_PATH = APP_DIR / "itemsALL.json"
 STATS_PATH = APP_DIR / "stats.txt"
 
 SLOT_COUNT = 6
-TYPE_ORDER = ["Starter items", "Basic items", "Epic items", "Legendary items"]
+TYPE_ORDER = ["Starter items", "Boots", "Basic items", "Epic items", "Legendary items"]
 GRID_COLUMNS = {
     "Starter items": 18,
+    "Boots": 18,
     "Basic items": 18,
     "Epic items": 18,
     "Legendary items": 18,
@@ -30,12 +31,12 @@ BORDER_COLORS = {
 }
 SORT_OPTIONS = ["Additional stats", "Gold cost", "Name"]
 
-
 ITEM_TILE_SIZE = 44
 SELECTED_TILE_SIZE = 40
 ITEM_LABEL_HEIGHT = 2.5
 
 
+@st.cache_data(show_spinner=False)
 def load_stats() -> list[str]:
     return [
         line.strip()
@@ -44,12 +45,22 @@ def load_stats() -> list[str]:
     ]
 
 
+@st.cache_data(show_spinner=False)
 def load_items() -> dict[str, dict]:
     raw_items = json.loads(ITEMS_PATH.read_text(encoding="utf-8"))
     for item_name, item_data in raw_items.items():
         item_data["name"] = item_name
         item_data["img_path"] = str((APP_DIR / item_data["img_path"]).resolve())
     return raw_items
+
+
+def extract_gold_cost(item_data: dict) -> int | None:
+    recipe = item_data.get("infobox", {}).get("Recipe", {})
+    raw_cost = recipe.get("Cost")
+    if raw_cost is None:
+        return None
+    digits = "".join(char for char in str(raw_cost) if char.isdigit())
+    return int(digits) if digits else None
 
 
 def prepare_items(items: dict[str, dict], canonical_stats: list[str]) -> dict[str, dict]:
@@ -70,20 +81,10 @@ def prepare_items(items: dict[str, dict], canonical_stats: list[str]) -> dict[st
     return prepared
 
 
-def extract_gold_cost(item_data: dict) -> int | None:
-    recipe = item_data.get("infobox", {}).get("Recipe", {})
-    raw_cost = recipe.get("Cost")
-    if raw_cost is None:
-        return None
-    digits = "".join(char for char in str(raw_cost) if char.isdigit())
-    return int(digits) if digits else None
-
-
 def group_items_by_type(items: dict[str, dict]) -> dict[str, list[str]]:
     grouped = {item_type: [] for item_type in TYPE_ORDER}
     for item_name, item_data in items.items():
-        item_type = item_data.get("type", "")
-        grouped.setdefault(item_type, []).append(item_name)
+        grouped.setdefault(item_data.get("type", ""), []).append(item_name)
 
     for item_names in grouped.values():
         item_names.sort()
@@ -130,6 +131,54 @@ def image_to_data_uri(image_path: str) -> str:
     return f"data:{mime_type};base64,{encoded}"
 
 
+@st.cache_data(show_spinner=False)
+def build_item_image_map(items_json: str) -> dict[str, str]:
+    items = json.loads(items_json)
+    image_map = {}
+    for item_name, item_data in items.items():
+        image_path = str((APP_DIR / item_data["img_path"]).resolve())
+        image_map[item_name] = image_to_data_uri(image_path)
+    return image_map
+
+
+@st.cache_data(show_spinner=False)
+def build_item_button_css(items_json: str) -> str:
+    items = json.loads(items_json)
+    rules = []
+    for item_name, item_data in items.items():
+        key_slug = "".join(char.lower() if char.isalnum() else "-" for char in item_name).strip("-")
+        image_uri = image_to_data_uri(str((APP_DIR / item_data["img_path"]).resolve()))
+        rules.append(
+            f"""
+            .st-key-item-{key_slug} {{
+                display: block;
+            }}
+            .st-key-item-{key_slug} > div {{
+                display: block;
+            }}
+            .st-key-item-{key_slug} button {{
+                min-height: 58px;
+                height: 58px;
+                border-radius: 4px;
+                border-width: 3px;
+                border-style: solid;
+                background-color: #10151e;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-image:
+                    linear-gradient(rgba(0, 0, 0, 0.04), rgba(0, 0, 0, 0.04)),
+                    url("{image_uri}");
+                color: transparent;
+                font-size: 0;
+                padding: 0;
+                transition: transform 0.08s ease, box-shadow 0.08s ease, border-color 0.08s ease;
+            }}
+            """
+        )
+    return "\n".join(rules)
+
+
 def ensure_selection_state() -> None:
     if "selected_items" not in st.session_state:
         st.session_state.selected_items = []
@@ -160,7 +209,7 @@ def border_color_for_count(stat_count: int) -> str:
     return BORDER_COLORS.get(stat_count, "#f59e0b")
 
 
-def inject_styles() -> None:
+def inject_styles(button_css: str) -> None:
     st.markdown(
         f"""
         <style>
@@ -247,21 +296,6 @@ def inject_styles() -> None:
         .stButton > button {{
             width: 100%;
         }}
-        [class*="st-key-item-"] button {{
-            min-height: {ITEM_TILE_SIZE}px;
-            height: {ITEM_TILE_SIZE}px;
-            border-radius: 4px;
-            border-width: 3px;
-            border-style: solid;
-            background-color: #10151e;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-size: cover;
-            color: transparent;
-            font-size: 0;
-            padding: 0;
-            transition: transform 0.08s ease, box-shadow 0.08s ease, border-color 0.08s ease;
-        }}
         [class*="st-key-item-"] button:hover {{
             transform: translateY(-1px);
             box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12);
@@ -292,13 +326,14 @@ def inject_styles() -> None:
         [data-testid="stMetricValue"] {{
             color: #f7d694;
         }}
+        {button_css}
         </style>
         """,
         unsafe_allow_html=True,
     )
 
 
-def render_selected_items(selected_items: list[dict]) -> None:
+def render_selected_items(selected_items: list[dict], image_map: dict[str, str]) -> None:
     st.markdown("#### Selected Items")
     if not selected_items:
         st.caption("Pick up to six items from the grids below.")
@@ -307,7 +342,7 @@ def render_selected_items(selected_items: list[dict]) -> None:
     cols = st.columns(min(len(selected_items), SLOT_COUNT))
     for index, item_data in enumerate(selected_items):
         with cols[index]:
-            image_uri = image_to_data_uri(item_data["img_path"])
+            image_uri = image_map.get(item_data["name"], "")
             st.markdown(
                 f"""
                 <div class="selected-card">
@@ -333,13 +368,8 @@ def render_stat_summary(canonical_stats: list[str], stat_counter: Counter) -> No
     for stat_name in canonical_stats:
         active_class = "active" if stat_counter.get(stat_name, 0) else ""
         count_suffix = f" ({stat_counter[stat_name]})" if stat_counter.get(stat_name, 0) else ""
-        stat_markup.append(
-            f'<div class="stat-chip {active_class}">{stat_name}{count_suffix}</div>'
-        )
-    st.markdown(
-        f'<div class="stat-cloud">{"".join(stat_markup)}</div>',
-        unsafe_allow_html=True,
-    )
+        stat_markup.append(f'<div class="stat-chip {active_class}">{stat_name}{count_suffix}</div>')
+    st.markdown(f'<div class="stat-cloud">{"".join(stat_markup)}</div>', unsafe_allow_html=True)
     st.markdown(
         """
         <div class="legend-row">
@@ -365,7 +395,6 @@ def render_item_button(
     is_selected = item_name in selected_items
     additional_stats = incremental_stat_count(item_data, selected_stats, is_selected)
     border_color = border_color_for_count(additional_stats)
-    image_uri = image_to_data_uri(item_data["img_path"])
 
     key_slug = "".join(char.lower() if char.isalnum() else "-" for char in item_name).strip("-")
     help_text = (
@@ -382,30 +411,8 @@ def render_item_button(
     st.markdown(
         f"""
         <style>
-        .st-key-item-{key_slug} {{
-            display: block;
-        }}
-        .st-key-item-{key_slug} > div {{
-            display: block;
-        }}
         .st-key-item-{key_slug} button {{
-            min-height: 58px;
-            height: 58px;
-            border-radius: 4px;
-            border-width: 3px;
-            border-style: solid;
             border-color: {border_color};
-            background-color: #10151e;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-size: cover;
-            background-image:
-                linear-gradient(rgba(0, 0, 0, 0.04), rgba(0, 0, 0, 0.04)),
-                url("{image_uri}");
-            color: transparent;
-            font-size: 0;
-            padding: 0;
-            transition: transform 0.08s ease, box-shadow 0.08s ease, border-color 0.08s ease;
             {selected_css}
         }}
         </style>
@@ -421,10 +428,7 @@ def render_item_button(
         on_click=add_item,
         args=(item_name,),
     )
-    st.markdown(
-        f'<div class="item-name-label">{item_name}</div>',
-        unsafe_allow_html=True,
-    )
+    st.markdown(f'<div class="item-name-label">{item_name}</div>', unsafe_allow_html=True)
 
 
 def render_item_grid(
@@ -450,8 +454,8 @@ def render_item_grid(
         st.markdown(f'<div class="type-heading">{item_type.replace(" items", "")}</div>', unsafe_allow_html=True)
         sorted_names = sorted(
             visible_item_names,
-            key=lambda item_name: get_sort_key(
-                item_name=item_name,
+            key=lambda current_item_name: get_sort_key(
+                item_name=current_item_name,
                 items=items,
                 selected_stats=selected_stats,
                 selected_items=selected_items,
@@ -477,20 +481,22 @@ def render_item_grid(
 
 
 def main() -> None:
-    st.set_page_config(
-        page_title="Jack of All Trades Calculator",
-        page_icon="🧮",
-        layout="wide",
-    )
-    inject_styles()
+    st.set_page_config(page_title="Jack of All Trades Calculator", page_icon="🧮", layout="wide")
     ensure_selection_state()
 
     canonical_stats = load_stats()
-    items = prepare_items(load_items(), canonical_stats)
+    raw_items = load_items()
+    items = prepare_items(raw_items, canonical_stats)
     grouped_items = group_items_by_type(items)
+    items_json = json.dumps(raw_items, sort_keys=True)
+    image_map = build_item_image_map(items_json)
+    button_css = build_item_button_css(items_json)
 
-    selected_item_names = st.session_state.selected_items
-    selected_items = [items[item_name] for item_name in selected_item_names if item_name in items]
+    inject_styles(button_css)
+
+    selected_item_names = [item_name for item_name in st.session_state.selected_items if item_name in items]
+    st.session_state.selected_items = selected_item_names
+    selected_items = [items[item_name] for item_name in selected_item_names]
 
     stat_counter = Counter()
     for item_data in selected_items:
@@ -510,7 +516,7 @@ def main() -> None:
 
     top_left, top_right = st.columns([1, 1.5])
     with top_left:
-        render_selected_items(selected_items)
+        render_selected_items(selected_items, image_map)
     with top_right:
         render_stat_summary(canonical_stats, stat_counter)
 

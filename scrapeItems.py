@@ -20,7 +20,7 @@ DEFAULT_FULL_JSON_PATH = Path("itemsALL.json")
 DEFAULT_STATS_PATH = Path("stats.txt")
 DEFAULT_SUBPAGE_CACHE_DIR = Path("item_subpages")
 TARGET_GAME_MODE = "classic sr 5v5"
-ITEM_TYPES = {"Starter items", "Basic items", "Epic items", "Legendary items"}
+ITEM_TYPES = {"Starter items", "Boots", "Basic items", "Epic items", "Legendary items"}
 EXCLUDED_BODY_SECTIONS = {
     "Notes",
     "Map-Specific Differences",
