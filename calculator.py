@@ -50,6 +50,7 @@ DEFAULT_EXCLUDED_ITEMS = [
     "Gustwalker Hatchling",
     "Mosstomper Seedling",
     "Scorchclaw Pup",
+    "Shattered Armguard"
 ]
 
 ITEM_TILE_SIZE = 44
