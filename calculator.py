@@ -30,6 +30,27 @@ BORDER_COLORS = {
     4: "#eab308",
 }
 SORT_OPTIONS = ["Additional stats", "Gold cost", "Name"]
+DEFAULT_EXCLUDED_ITEMS = [
+    "Chainlaced Crushers",
+    "Gunmetal Greaves",
+    "Armored Advance",
+    "Spellslinger's Shoes",
+    "Crimson Lucidity",
+    "Swiftmarch",
+    "Diadem of Songs",
+    "Fimbulwinter",
+    "Muramana",
+    "Zaz'Zak's Realmspike",
+    "Solstice Sleigh",
+    "Seraph's Embrace",
+    "Bloodsong",
+    "Bounty of Worlds",
+    "Celestial Opposition",
+    "Dream Maker",
+    "Gustwalker Hatchling",
+    "Mosstomper Seedling",
+    "Scorchclaw Pup",
+]
 
 ITEM_TILE_SIZE = 44
 SELECTED_TILE_SIZE = 40
@@ -438,15 +459,18 @@ def render_item_grid(
     stat_counter: Counter,
     sort_order: list[str],
     excluded_stats: list[str],
+    excluded_items: list[str],
 ) -> None:
     selected_stats = set(stat_counter)
     selection_locked = len(selected_items) >= SLOT_COUNT
     excluded_stats_set = set(excluded_stats)
+    excluded_items_set = set(excluded_items)
 
     for item_type, item_names in grouped_items.items():
         visible_item_names = [
             item_name
             for item_name in item_names
+            if item_name not in excluded_items_set
             if not excluded_stats_set.intersection(items[item_name]["mapped_stats"])
         ]
         if not visible_item_names:
@@ -495,30 +519,7 @@ def main() -> None:
     inject_styles(button_css)
 
     selected_item_names = [item_name for item_name in st.session_state.selected_items if item_name in items]
-    st.session_state.selected_items = selected_item_names
-    selected_items = [items[item_name] for item_name in selected_item_names]
-
-    stat_counter = Counter()
-    for item_data in selected_items:
-        stat_counter.update(item_data["mapped_stats"])
-
-    unique_stats_picked = len(stat_counter)
-    total_item_contributions = sum(item["mapped_count"] for item in selected_items)
-    duplicate_picks = total_item_contributions - unique_stats_picked
-
     st.title("Jack of All Trades Calculator")
-
-    summary_cols = st.columns(4)
-    summary_cols[0].metric("Items Selected", len(selected_items))
-    summary_cols[1].metric("Unique Stats Picked", unique_stats_picked)
-    summary_cols[2].metric("Total Stat Contributions", total_item_contributions)
-    summary_cols[3].metric("Duplicate Stat Picks", duplicate_picks)
-
-    top_left, top_right = st.columns([1, 1.5])
-    with top_left:
-        render_selected_items(selected_items, image_map)
-    with top_right:
-        render_stat_summary(canonical_stats, stat_counter)
 
     controls_left, controls_right = st.columns([1, 1])
     with controls_left:
@@ -536,7 +537,41 @@ def main() -> None:
             help="Hide all items from the gallery that contain any selected stat.",
         )
 
-    render_item_grid(grouped_items, items, selected_item_names, stat_counter, sort_order, excluded_stats)
+    excluded_items = [item_name for item_name in DEFAULT_EXCLUDED_ITEMS if item_name in items]
+
+    selected_item_names = [item_name for item_name in selected_item_names if item_name not in set(excluded_items)]
+    st.session_state.selected_items = selected_item_names
+    selected_items = [items[item_name] for item_name in selected_item_names]
+
+    stat_counter = Counter()
+    for item_data in selected_items:
+        stat_counter.update(item_data["mapped_stats"])
+
+    unique_stats_picked = len(stat_counter)
+    total_item_contributions = sum(item["mapped_count"] for item in selected_items)
+    duplicate_picks = total_item_contributions - unique_stats_picked
+
+    summary_cols = st.columns(4)
+    summary_cols[0].metric("Items Selected", len(selected_items))
+    summary_cols[1].metric("Unique Stats Picked", unique_stats_picked)
+    summary_cols[2].metric("Total Stat Contributions", total_item_contributions)
+    summary_cols[3].metric("Duplicate Stat Picks", duplicate_picks)
+
+    top_left, top_right = st.columns([1, 1.5])
+    with top_left:
+        render_selected_items(selected_items, image_map)
+    with top_right:
+        render_stat_summary(canonical_stats, stat_counter)
+
+    render_item_grid(
+        grouped_items,
+        items,
+        selected_item_names,
+        stat_counter,
+        sort_order,
+        excluded_stats,
+        excluded_items,
+    )
 
 
 if __name__ == "__main__":
