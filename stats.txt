@@ -1,0 +1,23 @@
+Attack damage
+Attack speed
+Ability haste
+Ability power
+Armor
+Percentage armor penetration
+Critical strike chance
+Critical strike damage
+Gold generation
+Heal and shield power
+Health
+Base health regeneration
+Life steal
+Lethality
+Flat magic penetration
+Percentage magic penetration
+Magic resistance
+Mana
+Base mana regeneration
+Flat movement speed
+Percentage movement speed
+Omnivamp
+Tenacity
