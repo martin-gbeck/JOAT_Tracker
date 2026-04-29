@@ -13,7 +13,7 @@ from bs4 import BeautifulSoup, Tag
 
 
 BASE_URL = "https://wiki.leagueoflegends.com"
-DEFAULT_SOURCE = Path("ScrapedPages/ItemPageWiki.html")
+DEFAULT_SOURCE = "https://wiki.leagueoflegends.com/en-us/Item"
 DEFAULT_IMAGE_DIR = Path("item_images")
 DEFAULT_JSON_PATH = Path("items.json")
 DEFAULT_FULL_JSON_PATH = Path("itemsALL.json")
@@ -585,3 +585,20 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
+# Run notes:
+# 1. Run these commands from the project folder that contains this file.
+# 2. Install dependencies if needed:
+#    python3 -m pip install requests beautifulsoup4
+# 3. Show all command-line options:
+#    python3 scrapeItems.py --help
+# 4. Run with the default local inputs/outputs:
+#    python3 scrapeItems.py
+#    This reads the live League of Legends wiki item page and stats.txt,
+#    caches item subpages in item_subpages/, downloads images to item_images/,
+#    and writes the scraped item data to itemsALL.json.
+# 5. To change output locations:
+#    python3 scrapeItems.py --json-path items.json --image-dir item_images
+# 6. To scrape from a different local HTML file or a page URL:
+#    python3 scrapeItems.py --source path/to/item-page.html

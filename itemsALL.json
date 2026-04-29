@@ -261,7 +261,176 @@
       "Fighter items",
       "Marksman items",
       "Assassin items",
+      "Map specific balancing",
       "Doran"
+    ]
+  },
+  "Doran's Bow": {
+    "name": "Doran's Bow",
+    "type": "Starter items",
+    "stats": [
+      "Attack damage",
+      "Attack speed",
+      "Omnivamp"
+    ],
+    "game_modes": [
+      "classic sr 5v5",
+      "FGM"
+    ],
+    "item_url": "https://wiki.leagueoflegends.com/en-us/Doran%27s_Bow",
+    "img_path": "item_images/doran_s_bow.png",
+    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Doran%27s_Bow_item.png/40px-Doran%27s_Bow_item.png?52c83",
+    "summary": "Doran's Bow is a starter item in League of Legends .",
+    "page_title": "Doran's Bow | League of Legends Wiki",
+    "infobox": {
+      "title": "Doran's Bow",
+      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Doran%27s_Bow_item.png?52c83",
+      "Limitations": {
+        "rows": [
+          "Limited to 1 Starter item."
+        ]
+      },
+      "Recipe": {
+        "Cost": "400",
+        "Sell": "160",
+        "ID": "1086"
+      },
+      "Availability": [
+        "SR 5v5",
+        "Nexus Blitz"
+      ],
+      "Menu": {
+        "rows": [
+          "Marksman Attack Damage Attack Speed Life Steal & Vamp"
+        ]
+      },
+      "Stats": {
+        "Base": [
+          {
+            "text": "+6 attack damage",
+            "raw_stat": "Attack damage",
+            "stat": "Attack damage"
+          },
+          {
+            "text": "+15% attack speed",
+            "raw_stat": "Attack speed",
+            "stat": "Attack speed"
+          },
+          {
+            "text": "+1. 5 % omnivamp",
+            "raw_stat": "Omnivamp",
+            "stat": "Omnivamp"
+          }
+        ]
+      }
+    },
+    "body_sections": {
+      "Cost Analysis": [
+        "Gold Value 6 attack damage = 210 15% attack speed = 375 1.5% omnivamp = 59. 5 Total Gold Value = 644. 5 Gold efficiency Doran's Bow's base stats are 161. 13 % gold efficient."
+      ],
+      "Similar items": [
+        "Cull",
+        "Dagger",
+        "Doran's Blade",
+        "Doran's Helm",
+        "Doran's Ring",
+        "Long Sword"
+      ]
+    },
+    "categories": [
+      "Starter items",
+      "Attack damage items",
+      "Attack speed items",
+      "Omnivamp items",
+      "Marksman items",
+      "2026 Annual Cycle item release"
+    ]
+  },
+  "Doran's Helm": {
+    "name": "Doran's Helm",
+    "type": "Starter items",
+    "stats": [
+      "Armor",
+      "Magic resistance",
+      "Health"
+    ],
+    "game_modes": [
+      "classic sr 5v5",
+      "FGM"
+    ],
+    "item_url": "https://wiki.leagueoflegends.com/en-us/Doran%27s_Helm",
+    "img_path": "item_images/doran_s_helm.png",
+    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Doran%27s_Helm_item.png/40px-Doran%27s_Helm_item.png?f4e0a",
+    "summary": "Doran's Helm is a starter item in League of Legends .",
+    "page_title": "Doran's Helm | League of Legends Wiki",
+    "infobox": {
+      "title": "Doran's Helm",
+      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Doran%27s_Helm_item.png?f4e0a",
+      "Passive": {
+        "rows": [
+          "Unique – Helping Hand : Basic attacks deal 5 bonus physical damage on-hit against minions ."
+        ]
+      },
+      "Limitations": {
+        "rows": [
+          "Limited to 1 Starter item."
+        ]
+      },
+      "Recipe": {
+        "Cost": "450",
+        "Sell": "180",
+        "ID": "1120"
+      },
+      "Availability": [
+        "SR 5v5",
+        "Nexus Blitz"
+      ],
+      "Menu": {
+        "rows": [
+          "Tank Health & Regeneration Armor Magic Resistance"
+        ]
+      },
+      "Stats": {
+        "Base": [
+          {
+            "text": "+10 armor",
+            "raw_stat": "Armor",
+            "stat": "Armor"
+          },
+          {
+            "text": "+10 magic resistance",
+            "raw_stat": "Magic resistance",
+            "stat": "Magic resistance"
+          },
+          {
+            "text": "+100 health",
+            "raw_stat": "Health",
+            "stat": "Health"
+          }
+        ]
+      }
+    },
+    "body_sections": {
+      "Cost Analysis": [
+        "Gold Value 100 health = 266. 67 10 armor = 200 10 magic resistance = 200 Total Gold Value = 666. 67 Gold efficiency Doran's Helm's base stats are 148. 15 % gold efficient."
+      ],
+      "Similar items": [
+        "Cloth Armor",
+        "Cull",
+        "Doran's Blade",
+        "Doran's Bow",
+        "Doran's Ring",
+        "Null-Magic Mantle",
+        "Ruby Crystal"
+      ]
+    },
+    "categories": [
+      "Starter items",
+      "Armor items",
+      "Health items",
+      "Magic resistance items",
+      "Tank items",
+      "2026 Annual Cycle item release"
     ]
   },
   "Doran's Ring": {
@@ -347,6 +516,7 @@
       "Health items",
       "On-hit effect items",
       "Mage items",
+      "Map specific balancing",
       "On-hit effects items",
       "Doran",
       "Items with passive abilities"
@@ -364,12 +534,12 @@
     ],
     "item_url": "https://wiki.leagueoflegends.com/en-us/Doran%27s_Shield",
     "img_path": "item_images/doran_s_shield.png",
-    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Doran%27s_Shield_item.png/40px-Doran%27s_Shield_item.png?0850e",
+    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Doran%27s_Shield_item.png/40px-Doran%27s_Shield_item.png?dc6b2",
     "summary": "Doran's Shield is a starter item in League of Legends .",
     "page_title": "Doran's Shield | League of Legends Wiki",
     "infobox": {
       "title": "Doran's Shield",
-      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Doran%27s_Shield_item.png?0850e",
+      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Doran%27s_Shield_item.png?dc6b2",
       "Passive": {
         "rows": [
           "Unique – Enduring Focus : After taking damage from a champion , gain bonus health regeneration per second equal to ( 0 – 5 / 0 – 3. 75 ) (based on current missing health) for 8 seconds, refreshing on subsequent champion damage taken. Area of effect , damage over time , or proc damage taken trigger this effect with the ranged values.",
@@ -438,6 +608,7 @@
       "Assassin items",
       "Mage items",
       "Tank items",
+      "Map specific balancing",
       "Doran",
       "Items with passive abilities"
     ]
@@ -692,7 +863,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -771,8 +942,7 @@
       "Passive": {
         "rows": [
           "Unique – Support Quest : Earn 400 through Shared Riches and this item's gold generation stat to automatically upgrade to Runic Compass , gaining the Ward active with 3 wards in stock.",
-          "Unique – Shared Riches : Grants a Shared Riches charge every 20 seconds, up to 3 charges. When an allied champion is within 1050 units of you, consume a charge in the following ways: • Kill a minion by any means, granting you 15 and the nearest allied champion kill gold . Damaging a minion below ( 50% / 30% ) of its maximum health with a basic attack will execute it, if any charges are available. • Damage an enemy champion or structure with a basic attack or ability, granting you ( 22 / 20 ) . A charge may be consumed this way only once per attack or ability.",
-          "Unique: Receives diminishing gold from excessive minion kills."
+          "Unique – Shared Riches : Grants a Shared Riches charge every 20 seconds, up to 3 charges. When an allied champion is within 1050 units of you, consume a charge in the following ways: • Kill a minion by any means, granting you 15 and the nearest allied champion kill gold . Damaging a minion below ( 50% / 30% ) of its maximum health with a basic attack will execute it, if any charges are available. • Damage an enemy champion or structure with a basic attack or ability, granting you ( 22 / 20 ) . A charge may be consumed this way only once per attack or ability."
         ],
         "linked_items": [
           "Runic Compass"
@@ -1006,7 +1176,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -1113,16 +1283,17 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
         "rows": [
-          "Berserker's Greaves Boots of Swiftness Ionian Boots of Lucidity Mercury's Treads Plated Steelcaps Sorcerer's Shoes"
+          "Berserker's Greaves Boots of Swiftness Gluttonous Greaves Ionian Boots of Lucidity Mercury's Treads Plated Steelcaps Sorcerer's Shoes"
         ],
         "linked_items": [
           "Berserker's Greaves",
           "Boots of Swiftness",
+          "Gluttonous Greaves",
           "Ionian Boots of Lucidity",
           "Mercury's Treads",
           "Plated Steelcaps",
@@ -1146,7 +1317,7 @@
     },
     "body_sections": {
       "Builds Into": [
-        "Berserker's Greaves Boots of Swiftness Ionian Boots of Lucidity Mercury's Treads Plated Steelcaps Sorcerer's Shoes",
+        "Berserker's Greaves Boots of Swiftness Gluttonous Greaves Ionian Boots of Lucidity Mercury's Treads Plated Steelcaps Sorcerer's Shoes",
         "Cost Analysis Gold Value 25 movement speed = 300 Total Gold Value = 300 Gold efficiency Boots is the basic item from which the gold value for the stat movement speed is derived (approximately 12 per point of movement speed).",
         "Other media [ edit source ]"
       ],
@@ -1201,7 +1372,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -1508,6 +1679,110 @@
       "2025 Annual Cycle item release"
     ]
   },
+  "Gluttonous Greaves": {
+    "name": "Gluttonous Greaves",
+    "type": "Boots",
+    "stats": [
+      "Flat movement speed",
+      "Omnivamp"
+    ],
+    "game_modes": [
+      "aram",
+      "classic sr 5v5",
+      "FGM"
+    ],
+    "item_url": "https://wiki.leagueoflegends.com/en-us/Gluttonous_Greaves",
+    "img_path": "item_images/gluttonous_greaves.png",
+    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Gluttonous_Greaves_item.png/40px-Gluttonous_Greaves_item.png?d560e",
+    "summary": "Gluttonous Greaves is a boots item in League of Legends .",
+    "page_title": "Gluttonous Greaves | League of Legends Wiki",
+    "infobox": {
+      "title": "Gluttonous Greaves",
+      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Gluttonous_Greaves_item.png?d560e",
+      "Passive": {
+        "rows": [
+          "Unique – Slay : Scoring a takedown against an enemy champion grants you 1% omnivamp , stacking up to 6 times for a total of 6% ."
+        ]
+      },
+      "Limitations": {
+        "rows": [
+          "Limited to 1 Boots item."
+        ]
+      },
+      "Recipe": {
+        "Cost": "950",
+        "Sell": "665",
+        "ID": "3008"
+      },
+      "Availability": [
+        "SR 5v5",
+        "ARAM",
+        "Nexus Blitz"
+      ],
+      "Builds into": {
+        "rows": [
+          "Immortal Path"
+        ],
+        "linked_items": [
+          "Immortal Path"
+        ]
+      },
+      "Menu": {
+        "rows": [
+          "Movement Life Steal & Vamp"
+        ]
+      },
+      "Stats": {
+        "Base": [
+          {
+            "text": "+45 movement speed",
+            "raw_stat": "Movement speed",
+            "stat": "Flat movement speed"
+          },
+          {
+            "text": "+4% omnivamp",
+            "raw_stat": "Omnivamp",
+            "stat": "Omnivamp"
+          }
+        ]
+      }
+    },
+    "body_sections": {
+      "Recipe": {
+        "table": {
+          "text": "Gluttonous Greaves 950 ( 650 ) Boots 300",
+          "items": [
+            "Gluttonous Greaves",
+            "Gluttonous Greaves",
+            "Boots",
+            "Boots"
+          ]
+        }
+      },
+      "Builds Into": [
+        "Immortal Path",
+        "Cost Analysis Gold Value 45 movement speed = 540 4% omnivamp = 158. 67 Total Gold Value = 698. 67 Gold efficiency Gluttonous Greaves' base stats are 73. 54 % gold efficient.",
+        "Other media [ edit source ]"
+      ],
+      "Cost Analysis": [
+        "Gold Value 45 movement speed = 540 4% omnivamp = 158. 67 Total Gold Value = 698. 67 Gold efficiency Gluttonous Greaves' base stats are 73. 54 % gold efficient."
+      ],
+      "Similar items": [
+        "Berserker's Greaves",
+        "Boots of Swiftness",
+        "Ionian Boots of Lucidity",
+        "Mercury's Treads",
+        "Plated Steelcaps",
+        "Sorcerer's Shoes"
+      ]
+    },
+    "categories": [
+      "Boots items",
+      "Movement items",
+      "Omnivamp items",
+      "2026 Annual Cycle item release"
+    ]
+  },
   "Gunmetal Greaves": {
     "name": "Gunmetal Greaves",
     "type": "Boots",
@@ -1628,6 +1903,121 @@
       "2025 Annual Cycle item release"
     ]
   },
+  "Immortal Path": {
+    "name": "Immortal Path",
+    "type": "Boots",
+    "stats": [
+      "Flat movement speed",
+      "Omnivamp"
+    ],
+    "game_modes": [
+      "classic sr 5v5"
+    ],
+    "item_url": "https://wiki.leagueoflegends.com/en-us/Immortal_Path",
+    "img_path": "item_images/immortal_path.png",
+    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Immortal_Path_item.png/40px-Immortal_Path_item.png?c2e5b",
+    "summary": "Immortal Path is a boots item in League of Legends . It is exclusive to Classic Summoner's Rift 5v5 . Requires completion of the Mid Lane Role Quest to obtain. Once the quest is completed, Gluttonous Greaves is upgraded into this item for free. If Gluttonous Greaves is in the inventory at the time of quest completion, it is automatically upgraded into these boots.",
+    "page_title": "Immortal Path | League of Legends Wiki",
+    "infobox": {
+      "title": "Immortal Path",
+      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Immortal_Path_item.png?c2e5b",
+      "Passive": {
+        "rows": [
+          "Unique – Slay : Scoring a takedown against an enemy champion grants you 1% omnivamp , stacking up to 6 times for a total of 6% .",
+          "Unique – Now and Forever : While above 50% of your maximum health , you deal 5% increased damage. While below 50% of your maximum health , you gain 15% increased healing , shielding , and health regeneration ."
+        ]
+      },
+      "Limitations": {
+        "rows": [
+          "Limited to 1 Boots item."
+        ]
+      },
+      "Requirements": {
+        "rows": [
+          "Requires completion of the Mid Lane Role Quest to obtain. Once the quest is completed, Gluttonous Greaves is upgraded into this item for free. If Gluttonous Greaves is in the inventory at the time of quest completion, it is automatically upgraded into these boots."
+        ],
+        "linked_items": [
+          "Gluttonous Greaves",
+          "Gluttonous Greaves"
+        ]
+      },
+      "Recipe": {
+        "Cost": "950",
+        "Sell": "665",
+        "ID": "3168"
+      },
+      "Availability": [
+        "SR 5v5"
+      ],
+      "Menu": {
+        "rows": [
+          "Movement Life Steal & Vamp"
+        ]
+      },
+      "Keywords": {
+        "rows": [
+          "boots"
+        ]
+      },
+      "Stats": {
+        "Base": [
+          {
+            "text": "+45 movement speed",
+            "raw_stat": "Movement speed",
+            "stat": "Flat movement speed"
+          },
+          {
+            "text": "+4% omnivamp",
+            "raw_stat": "Omnivamp",
+            "stat": "Omnivamp"
+          }
+        ]
+      }
+    },
+    "body_sections": {
+      "Recipe": {
+        "table": {
+          "text": "Immortal Path 950 (Special) Gluttonous Greaves 950 ( 650 ) Boots 300",
+          "items": [
+            "Immortal Path",
+            "Immortal Path",
+            "Gluttonous Greaves",
+            "Gluttonous Greaves",
+            "Boots",
+            "Boots"
+          ]
+        },
+        "cost_analysis": {
+          "entries": [
+            "45 movement speed = 540",
+            "4% omnivamp = 158. 67",
+            "Total Gold Value = 698. 67",
+            "Immortal Path's base stats are 73. 54 % gold efficient."
+          ],
+          "total_gold_value": "698. 67",
+          "gold_efficiency": "73. 54%",
+          "text": "Gold Value 45 movement speed = 540 4% omnivamp = 158. 67 Total Gold Value = 698. 67 Gold efficiency Immortal Path's base stats are 73. 54 % gold efficient."
+        }
+      },
+      "Cost Analysis": [
+        "Gold Value 45 movement speed = 540 4% omnivamp = 158. 67 Total Gold Value = 698. 67 Gold efficiency Immortal Path's base stats are 73. 54 % gold efficient."
+      ],
+      "Similar items": [
+        "Armored Advance",
+        "Chainlaced Crushers",
+        "Crimson Lucidity",
+        "Gunmetal Greaves",
+        "Spellslinger's Shoes",
+        "Swiftmarch"
+      ]
+    },
+    "categories": [
+      "Boots items",
+      "Movement items",
+      "Omnivamp items",
+      "2026 Annual Cycle item release"
+    ]
+  },
   "Ionian Boots of Lucidity": {
     "name": "Ionian Boots of Lucidity",
     "type": "Boots",
@@ -1666,7 +2056,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -1769,7 +2159,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -1890,7 +2280,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -1999,7 +2389,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -2320,7 +2710,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -2414,7 +2804,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -2498,7 +2888,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -2581,7 +2971,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -2655,7 +3045,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -2742,7 +3132,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -2821,7 +3211,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -2896,7 +3286,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -2988,12 +3378,12 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
         "rows": [
-          "Caulfield's Warhammer Eclipse Endless Hunger Executioner's Calling Hearthbound Axe Hexdrinker Hexoptics C44 Last Whisper Lifeline Manamune Noonquiver Opportunity Phage Rectrix Serrated Dirk Steel Sigil Tiamat Tunneler Vampiric Scepter Voltaic Cyclosword Youmuu's Ghostblade Yun Tal Wildarrows"
+          "Caulfield's Warhammer Eclipse Endless Hunger Executioner's Calling Hearthbound Axe Hexdrinker Hexoptics C44 Last Whisper Lifeline Manamune Noonquiver Phage Rectrix Serrated Dirk Steel Sigil Tiamat Tunneler Vampiric Scepter Voltaic Cyclosword Youmuu's Ghostblade Yun Tal Wildarrows"
         ],
         "linked_items": [
           "Caulfield's Warhammer",
@@ -3007,7 +3397,6 @@
           "Lifeline",
           "Manamune",
           "Noonquiver",
-          "Opportunity",
           "Phage",
           "Rectrix",
           "Serrated Dirk",
@@ -3037,7 +3426,7 @@
     },
     "body_sections": {
       "Builds Into": [
-        "Caulfield's Warhammer Eclipse Endless Hunger Executioner's Calling Hearthbound Axe Hexdrinker Hexoptics C44 Last Whisper Lifeline Manamune Noonquiver Opportunity Phage Rectrix Serrated Dirk Steel Sigil Tiamat Tunneler Vampiric Scepter Voltaic Cyclosword Youmuu's Ghostblade Yun Tal Wildarrows",
+        "Caulfield's Warhammer Eclipse Endless Hunger Executioner's Calling Hearthbound Axe Hexdrinker Hexoptics C44 Last Whisper Lifeline Manamune Noonquiver Phage Rectrix Serrated Dirk Steel Sigil Tiamat Tunneler Vampiric Scepter Voltaic Cyclosword Youmuu's Ghostblade Yun Tal Wildarrows",
         "Cost Analysis Gold Value 10 attack damage = 350 Total Gold Value = 350 Gold efficiency Long Sword is the basic item from which the gold value for the stat attack damage is derived (approximately 35 per point of attack damage).",
         "Other media [ edit source ]"
       ],
@@ -3084,7 +3473,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -3166,7 +3555,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -3251,12 +3640,12 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
         "rows": [
-          "Black Cleaver Blade of the Ruined King Bloodthirster Death's Dance Eclipse Endless Hunger Guinsoo's Rageblade Hexoptics C44 Hullbreaker Immortal Shieldbow Infinity Edge Mercurial Scimitar Opportunity Serpent's Fang Spear of Shojin Statikk Shiv Sterak's Gage The Brutalizer The Collector"
+          "Black Cleaver Blade of the Ruined King Bloodthirster Death's Dance Eclipse Endless Hunger Guinsoo's Rageblade Hexoptics C44 Hullbreaker Immortal Shieldbow Infinity Edge Mercurial Scimitar Serpent's Fang Spear of Shojin Statikk Shiv Sterak's Gage The Brutalizer The Collector"
         ],
         "linked_items": [
           "Black Cleaver",
@@ -3271,7 +3660,6 @@
           "Immortal Shieldbow",
           "Infinity Edge",
           "Mercurial Scimitar",
-          "Opportunity",
           "Serpent's Fang",
           "Spear of Shojin",
           "Statikk Shiv",
@@ -3297,7 +3685,7 @@
     },
     "body_sections": {
       "Builds Into": [
-        "Black Cleaver Blade of the Ruined King Bloodthirster Death's Dance Eclipse Endless Hunger Guinsoo's Rageblade Hexoptics C44 Hullbreaker Immortal Shieldbow Infinity Edge Mercurial Scimitar Opportunity Serpent's Fang Spear of Shojin Statikk Shiv Sterak's Gage The Brutalizer The Collector",
+        "Black Cleaver Blade of the Ruined King Bloodthirster Death's Dance Eclipse Endless Hunger Guinsoo's Rageblade Hexoptics C44 Hullbreaker Immortal Shieldbow Infinity Edge Mercurial Scimitar Serpent's Fang Spear of Shojin Statikk Shiv Sterak's Gage The Brutalizer The Collector",
         "Cost Analysis Gold Value 25 attack damage = 875 Total Gold Value = 875 Gold efficiency Pickaxe's base stats are 100% gold efficient.",
         "Other media [ edit source ]"
       ],
@@ -3344,7 +3732,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -3419,7 +3807,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -3523,7 +3911,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -3604,18 +3992,19 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
         "rows": [
-          "Ardent Censer Cosmic Drive Lich Bane Shurelya's Battlesong Stormsurge"
+          "Ardent Censer Cosmic Drive Lich Bane Shurelya's Battlesong Statikk Shiv Stormsurge"
         ],
         "linked_items": [
           "Ardent Censer",
           "Cosmic Drive",
           "Lich Bane",
           "Shurelya's Battlesong",
+          "Statikk Shiv",
           "Stormsurge"
         ]
       },
@@ -3657,7 +4046,7 @@
         }
       },
       "Builds Into": [
-        "Ardent Censer Cosmic Drive Lich Bane Shurelya's Battlesong Stormsurge",
+        "Ardent Censer Cosmic Drive Lich Bane Shurelya's Battlesong Statikk Shiv Stormsurge",
         "Cost Analysis Gold Value 30 ability power = 600 4% movement speed = 260. 42 Total Gold Value = 860. 42 Gold efficiency Aether Wisp's base stats are 95. 6 % gold efficient.",
         "Other media [ edit source ]"
       ],
@@ -3719,7 +4108,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -3821,7 +4210,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -3939,7 +4328,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -4039,7 +4428,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -4143,7 +4532,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -4242,7 +4631,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -4354,12 +4743,12 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
         "rows": [
-          "Dead Man's Plate Iceborn Gauntlet Jak'Sho, The Protean Knight's Vow Sunfire Aegis Thornmail Trailblazer Unending Despair"
+          "Dead Man's Plate Iceborn Gauntlet Jak'Sho, The Protean Knight's Vow Sunfire Aegis Thornmail Unending Despair"
         ],
         "linked_items": [
           "Dead Man's Plate",
@@ -4368,7 +4757,6 @@
           "Knight's Vow",
           "Sunfire Aegis",
           "Thornmail",
-          "Trailblazer",
           "Unending Despair"
         ]
       },
@@ -4400,7 +4788,7 @@
         }
       },
       "Builds Into": [
-        "Dead Man's Plate Iceborn Gauntlet Jak'Sho, The Protean Knight's Vow Sunfire Aegis Thornmail Trailblazer Unending Despair",
+        "Dead Man's Plate Iceborn Gauntlet Jak'Sho, The Protean Knight's Vow Sunfire Aegis Thornmail Unending Despair",
         "Cost Analysis Gold Value 40 armor = 800 Total Gold Value = 800 Gold efficiency Chain Vest's base stats are 100% gold efficient.",
         "Other media [ edit source ]"
       ],
@@ -4450,7 +4838,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -4550,7 +4938,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -4647,7 +5035,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -4735,7 +5123,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -4845,7 +5233,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -4938,7 +5326,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -5035,7 +5423,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -5147,7 +5535,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -5249,7 +5637,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -5366,7 +5754,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -5471,7 +5859,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -5573,7 +5961,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -5694,7 +6082,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -5800,7 +6188,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -5911,7 +6299,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -6002,7 +6390,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -6103,7 +6491,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -6200,7 +6588,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -6318,7 +6706,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -6406,17 +6794,16 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
         "rows": [
-          "Kraken Slayer Lifeline Statikk Shiv Youmuu's Ghostblade"
+          "Kraken Slayer Lifeline Youmuu's Ghostblade"
         ],
         "linked_items": [
           "Kraken Slayer",
           "Lifeline",
-          "Statikk Shiv",
           "Youmuu's Ghostblade"
         ]
       },
@@ -6453,7 +6840,7 @@
         }
       },
       "Builds Into": [
-        "Kraken Slayer Lifeline Statikk Shiv Youmuu's Ghostblade",
+        "Kraken Slayer Lifeline Youmuu's Ghostblade",
         "Cost Analysis Gold Value 15 attack damage = 525 4% movement speed = 260. 42 Total Gold Value = 785. 42 Gold efficiency Rectrix's base stats are 101. 34 % gold efficient.",
         "Other media [ edit source ]"
       ],
@@ -6512,7 +6899,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -6604,8 +6991,7 @@
       "Passive": {
         "rows": [
           "Unique – Support Quest : Earn 800 through Shared Riches and this item's gold generation stat to automatically upgrade to Bounty of Worlds , increasing the Ward active to instead have 4 wards in stock.",
-          "Unique – Shared Riches : Grants a Shared Riches charge every 20 seconds, up to 3 charges. When an allied champion is within 1050 units of you, consume a charge in the following ways: • Kill a minion by any means, granting you 20 and the nearest allied champion kill gold . Damaging a minion below ( 50% / 30% ) of its maximum health with a basic attack will execute it, if any charges are available. • Damage an enemy champion or structure with a basic attack or ability, granting you ( 24 / 22 ) . A charge may be consumed this way only once per attack or ability.",
-          "Unique: Receives diminishing gold from excessive minion kills."
+          "Unique – Shared Riches : Grants a Shared Riches charge every 20 seconds, up to 3 charges. When an allied champion is within 1050 units of you, consume a charge in the following ways: • Kill a minion by any means, granting you 20 and the nearest allied champion kill gold . Damaging a minion below ( 50% / 30% ) of its maximum health with a basic attack will execute it, if any charges are available. • Damage an enemy champion or structure with a basic attack or ability, granting you ( 24 / 22 ) . A charge may be consumed this way only once per attack or ability."
         ],
         "linked_items": [
           "Bounty of Worlds"
@@ -6725,7 +7111,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -6832,7 +7218,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -6938,18 +7324,17 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
         "rows": [
-          "Bastionbreaker Edge of Night Hubris Opportunity Serpent's Fang Spectral Cutlass The Collector Umbral Glaive Youmuu's Ghostblade"
+          "Bastionbreaker Edge of Night Hubris Serpent's Fang Spectral Cutlass The Collector Umbral Glaive Youmuu's Ghostblade"
         ],
         "linked_items": [
           "Bastionbreaker",
           "Edge of Night",
           "Hubris",
-          "Opportunity",
           "Serpent's Fang",
           "Spectral Cutlass",
           "The Collector",
@@ -6997,7 +7382,7 @@
         }
       },
       "Builds Into": [
-        "Bastionbreaker Edge of Night Hubris Opportunity Serpent's Fang Spectral Cutlass The Collector Umbral Glaive Youmuu's Ghostblade",
+        "Bastionbreaker Edge of Night Hubris Serpent's Fang Spectral Cutlass The Collector Umbral Glaive Youmuu's Ghostblade",
         "Cost Analysis Gold Value 20 attack damage = 700 10 lethality = 300 Total Gold Value = 1000 Gold efficiency Although not a basic item , Serrated Dirk is the item from which the gold value for the stat lethality is derived (approximately 30 per point of lethality).",
         "Other media [ edit source ]"
       ],
@@ -7058,7 +7443,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Menu": {
@@ -7159,7 +7544,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -7253,7 +7638,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -7362,7 +7747,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -7465,7 +7850,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -7589,7 +7974,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -7686,7 +8071,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -7797,7 +8182,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -7899,7 +8284,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -8004,7 +8389,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -8091,18 +8476,17 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
         "rows": [
-          "Dead Man's Plate Force of Nature Hullbreaker Trailblazer"
+          "Dead Man's Plate Force of Nature Hullbreaker"
         ],
         "linked_items": [
           "Dead Man's Plate",
           "Force of Nature",
-          "Hullbreaker",
-          "Trailblazer"
+          "Hullbreaker"
         ]
       },
       "Menu": {
@@ -8143,7 +8527,7 @@
         }
       },
       "Builds Into": [
-        "Dead Man's Plate Force of Nature Hullbreaker Trailblazer",
+        "Dead Man's Plate Force of Nature Hullbreaker",
         "Cost Analysis Gold Value 200 health = 533. 33 4% movement speed = 260. 42 Total Gold Value = 793. 75 Gold efficiency Winged Moonplate's base stats are 99. 22 % gold efficient.",
         "Other media [ edit source ]"
       ],
@@ -8196,7 +8580,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Builds into": {
@@ -8315,7 +8699,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -8474,7 +8858,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Menu": {
@@ -8633,7 +9017,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -8770,7 +9154,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -8941,7 +9325,7 @@
       "image_url": "https://wiki.leagueoflegends.com/en-us/images/Axiom_Arc_item.png?faf11",
       "Passive": {
         "rows": [
-          "Unique – Flux : Scoring a takedown against an enemy champion within 3 seconds of damaging them refunds 15% (+ 0. 15 % per 1 Lethality) of your ultimate ability's total cooldown."
+          "Unique – Flux : Scoring a takedown against an enemy champion within 3 seconds of damaging them refunds 10% (+ 0. 25 % per 1 Lethality) of your ultimate ability's total cooldown."
         ]
       },
       "Limitations": {
@@ -8956,7 +9340,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -9066,7 +9450,6 @@
         "Umbral Glaive",
         "The Collector",
         "Serpent's Fang",
-        "Opportunity",
         "Profane Hydra",
         "Bastionbreaker"
       ]
@@ -9122,7 +9505,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -9243,8 +9626,7 @@
       "Similar items": [
         "Locket of the Iron Solari",
         "Zeke's Convergence",
-        "Knight's Vow",
-        "Trailblazer"
+        "Knight's Vow"
       ]
     },
     "categories": [
@@ -9296,7 +9678,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -9440,7 +9822,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Menu": {
@@ -9552,7 +9934,6 @@
         "Youmuu's Ghostblade",
         "The Collector",
         "Serpent's Fang",
-        "Opportunity",
         "Profane Hydra",
         "Umbral Glaive"
       ]
@@ -9607,7 +9988,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -9786,7 +10167,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Menu": {
@@ -9949,7 +10330,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -10115,7 +10496,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Menu": {
@@ -10259,8 +10640,7 @@
       },
       "Passive": {
         "rows": [
-          "Unique – Spellblade : After using an ability, your next basic attack within 10 seconds deals 100% base AD bonus physical damage on-hit . If the target is a champion, inflict them with Expose Weakness for 4 seconds, causing them to take ( 8% / 5% ) increased damage from all sources (1. 5 second cooldown, starts after using the empowered attack).",
-          "Unique: Receives diminishing gold from excessive minion kills."
+          "Unique – Spellblade : After using an ability, your next basic attack within 10 seconds deals 100% base AD bonus physical damage on-hit . If the target is a champion, inflict them with Expose Weakness for 4 seconds, causing them to take ( 8% / 5% ) increased damage from all sources (1. 5 second cooldown, starts after using the empowered attack)."
         ]
       },
       "Limitations": {
@@ -10407,7 +10787,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -10536,8 +10916,7 @@
       },
       "Passive": {
         "rows": [
-          "Unique – Upgrade : You have completed the support quest and can now upgrade this item, Bounty of Worlds , for free into Bloodsong , Celestial Opposition , Dream Maker , Solstice Sleigh , or Zaz'Zak's Realmspike by selecting one of them from a custom menu in the HUD or the shop. The upgrade can be done outside the shop using the menu.",
-          "Unique: Receives diminishing gold from excessive minion kills."
+          "Unique – Upgrade : You have completed the support quest and can now upgrade this item, Bounty of Worlds , for free into Bloodsong , Celestial Opposition , Dream Maker , Solstice Sleigh , or Zaz'Zak's Realmspike by selecting one of them from a custom menu in the HUD or the shop. The upgrade can be done outside the shop using the menu."
         ],
         "linked_items": [
           "Bloodsong",
@@ -10670,8 +11049,7 @@
       },
       "Passive": {
         "rows": [
-          "Unique – Blessing of the Mountain : Become Blessed to reduce incoming champion damage by ( 35% / 25% ) , lingering for 2 seconds after taking damage from a champion. After the linger ends, you lose Blessed to unleash a shockwave around you that slows enemies within 500 units by 50% for 1. 5 seconds (18 second cooldown, timer restarts upon taking damage from champions).",
-          "Unique: Receives diminishing gold from excessive minion kills."
+          "Unique – Blessing of the Mountain : Become Blessed to reduce incoming champion damage by ( 35% / 25% ) , lingering for 2 seconds after taking damage from a champion. After the linger ends, you lose Blessed to unleash a shockwave around you that slows enemies within 500 units by 50% for 1. 5 seconds (18 second cooldown, timer restarts upon taking damage from champions)."
         ]
       },
       "Limitations": {
@@ -10814,7 +11192,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -10983,7 +11361,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -11174,7 +11552,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -11333,7 +11711,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -11505,7 +11883,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -11598,26 +11976,20 @@
             "55 armor = 1100",
             "4% movement speed = 260. 42",
             "Total Gold Value = 2293. 75",
-            "20 flat movement speed = 240",
-            "40 on-hit physical damage = 866. 67 Total Gold Value = 3400. 42",
-            "Total Gold Value = 3400. 42",
-            "44 - 162. 9 on-hit physical damage (based on 100% base AD ) = 953. 33 - 3529. 5 Total Gold Value = 4353. 75 - 6929. 92",
-            "Total Gold Value = 4353. 75 - 6929. 92",
+            "20 flat movement speed = 240 Total Gold Value = 2533. 75",
+            "Total Gold Value = 2533. 75",
             "Dead Man's Plate's base stats are 79. 09 % gold efficient.",
-            "Dead Man's Plate becomes 117. 26 % gold efficient at maximum Momentum stacks.",
-            "Dead Man's Plate is 150. 13 % gold efficient on a level 1 Orianna due to Shipwrecker at maximum Momentum stacks.",
-            "Dead Man's Plate is 238. 96 % gold efficient on a level 18 Mega Gnar due to Shipwrecker at maximum Momentum stacks."
+            "Dead Man's Plate becomes 87. 37 % gold efficient at maximum Momentum stacks."
           ],
-          "total_gold_value": "4353. 75",
-          "gold_efficiency": "238. 96%",
-          "text": "Gold Value 350 health = 933. 33 55 armor = 1100 4% movement speed = 260. 42 Total Gold Value = 2293. 75 Gold Value of maximum Momentum passive 20 flat movement speed = 240 40 on-hit physical damage = 866. 67 Total Gold Value = 3400. 42 44 - 162. 9 on-hit physical damage (based on 100% base AD ) = 953. 33 - 3529. 5 Total Gold Value = 4353. 75 - 6929. 92 Gold efficiency Dead Man's Plate's base stats are 79. 09 % gold efficient. Dead Man's Plate becomes 117. 26 % gold efficient at maximum Momentum stacks. Dead Man's Plate is 150. 13 % gold efficient on a level 1 Orianna due to Shipwrecker at maximum Momentum stacks. Dead Man's Plate is 238. 96 % gold efficient on a level 18 Mega Gnar due to Shipwrecker at maximum Momentum stacks."
+          "total_gold_value": "2533. 75",
+          "gold_efficiency": "87. 37%",
+          "text": "Gold Value 350 health = 933. 33 55 armor = 1100 4% movement speed = 260. 42 Total Gold Value = 2293. 75 Gold Value of maximum Momentum passive 20 flat movement speed = 240 Total Gold Value = 2533. 75 Gold efficiency Dead Man's Plate's base stats are 79. 09 % gold efficient. Dead Man's Plate becomes 87. 37 % gold efficient at maximum Momentum stacks."
         }
       },
       "Cost Analysis": [
-        "Gold Value 350 health = 933. 33 55 armor = 1100 4% movement speed = 260. 42 Total Gold Value = 2293. 75 Gold Value of maximum Momentum passive 20 flat movement speed = 240 40 on-hit physical damage = 866. 67 Total Gold Value = 3400. 42 44 - 162. 9 on-hit physical damage (based on 100% base AD ) = 953. 33 - 3529. 5 Total Gold Value = 4353. 75 - 6929. 92 Gold efficiency Dead Man's Plate's base stats are 79. 09 % gold efficient. Dead Man's Plate becomes 117. 26 % gold efficient at maximum Momentum stacks. Dead Man's Plate is 150. 13 % gold efficient on a level 1 Orianna due to Shipwrecker at maximum Momentum stacks. Dead Man's Plate is 238. 96 % gold efficient on a level 18 Mega Gnar due to Shipwrecker at maximum Momentum stacks."
+        "Gold Value 350 health = 933. 33 55 armor = 1100 4% movement speed = 260. 42 Total Gold Value = 2293. 75 Gold Value of maximum Momentum passive 20 flat movement speed = 240 Total Gold Value = 2533. 75 Gold efficiency Dead Man's Plate's base stats are 79. 09 % gold efficient. Dead Man's Plate becomes 87. 37 % gold efficient at maximum Momentum stacks."
       ],
       "Similar items": [
-        "Trailblazer",
         "Sunfire Aegis",
         "Thornmail",
         "Randuin's Omen",
@@ -11677,7 +12049,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -11834,7 +12206,7 @@
       "Passive": {
         "rows": [
           "Unique – Harmony : Grants heal and shield power equal to 0. 5 % bonus mana .",
-          "Unique – Consonance : Heal the most wounded allied champion you have healed or shielded in the last 3 seconds who is in combat with champions within 900 units for 0. 8 % of your maximum mana (1 second cooldown)."
+          "Unique – Consonance : Heal the nearest and most wounded allied champion within 900 units for 0. 8 % of your maximum mana if you or any allied champion you have healed or shielded in the last 3 seconds is in combat with enemy champions (1 second cooldown for triggering the heal)."
         ]
       },
       "Limitations": {
@@ -11849,7 +12221,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -12017,8 +12389,7 @@
       },
       "Passive": {
         "rows": [
-          "Unique – Dream Maker : Every 8 seconds, you gain a Blue Dream Bubble and a Purple Dream Bubble . Granting a heal or shield to an allied champion (excluding yourself) causes you to grant both of your Dream Bubbles to them, empowering them for 3 seconds. The Blue Bubble reduces the next instance of non- minion damage they take by 75 – 255 (based on your level) and the Purple Bubble grants them 50 – 170 (based on your level) bonus magic damage on-hit on their next basic attack.",
-          "Unique: Receives diminishing gold from excessive minion kills."
+          "Unique – Dream Maker : Every 8 seconds, you gain a Blue Dream Bubble and a Purple Dream Bubble . Granting a heal or shield to an allied champion (excluding yourself) causes you to grant both of your Dream Bubbles to them, empowering them for 3 seconds. The Blue Bubble reduces the next instance of non- minion damage they take by 75 – 255 (based on your level) and the Purple Bubble grants them 50 – 170 (based on your level) bonus magic damage on-hit on their next basic attack."
         ]
       },
       "Limitations": {
@@ -12152,7 +12523,7 @@
       "image_url": "https://wiki.leagueoflegends.com/en-us/images/Dusk_and_Dawn_item.png?be79a",
       "Passive": {
         "rows": [
-          "Unique – Spellblade : After using an ability , your next basic attack within 10 seconds deals 75% base AD (+ 10% AP) bonus magic damage on-hit and applies on-hit effects to the target again after a 0. 2 -second delay (1. 5 second cooldown, starts after using the empowered attack)."
+          "Unique – Spellblade : After using an ability , your next basic attack within 10 seconds heals you for 10% AP (+ 3% bonus health) , deals 75% base AD (+ 10% AP) bonus magic damage on-hit, and applies on-hit effects to the target again after a 0. 2 -second delay (1. 5 second cooldown, starts after using the empowered attack)."
         ]
       },
       "Limitations": {
@@ -12167,7 +12538,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -12184,7 +12555,7 @@
       "Stats": {
         "Base": [
           {
-            "text": "+70 ability power",
+            "text": "+60 ability power",
             "raw_stat": "Ability power",
             "stat": "Ability power"
           },
@@ -12194,19 +12565,19 @@
             "stat": "Ability haste"
           },
           {
-            "text": "+25% attack speed",
+            "text": "+20% attack speed",
             "raw_stat": "Attack speed",
             "stat": "Attack speed"
           },
           {
-            "text": "+350 health",
+            "text": "+300 health",
             "raw_stat": "Health",
             "stat": "Health"
           }
         ],
         "Masterwork": [
           {
-            "text": "+70 (+12. 5 ) ability power",
+            "text": "+60 (+12. 5 ) ability power",
             "raw_stat": "Ability power",
             "stat": "Ability power"
           },
@@ -12216,19 +12587,19 @@
             "stat": "Ability haste"
           },
           {
-            "text": "+25% (+8. 33 %) attack speed",
+            "text": "+20% (+8. 33 %) attack speed",
             "raw_stat": "Attack speed",
             "stat": "Attack speed"
           },
           {
-            "text": "+350 (+90) health",
+            "text": "+300 (+90) health",
             "raw_stat": "Health",
             "stat": "Health"
           }
         ],
         "Total": [
           {
-            "text": "+82. 5 ability power",
+            "text": "+72. 5 ability power",
             "raw_stat": "Ability power",
             "stat": "Ability power"
           },
@@ -12238,12 +12609,12 @@
             "stat": "Ability haste"
           },
           {
-            "text": "+33. 33 % attack speed",
+            "text": "+28. 33 % attack speed",
             "raw_stat": "Attack speed",
             "stat": "Attack speed"
           },
           {
-            "text": "+440 health",
+            "text": "+390 health",
             "raw_stat": "Health",
             "stat": "Health"
           }
@@ -12275,20 +12646,20 @@
         },
         "cost_analysis": {
           "entries": [
-            "70 ability power = 1400",
+            "60 ability power = 1200",
             "20 ability haste = 1000",
-            "25% attack speed = 625",
-            "350 health = 933. 33",
-            "Total Gold Value = 3958. 33",
-            "Dusk and Dawn's base stats are 127. 69 % gold efficient."
+            "20% attack speed = 500",
+            "300 health = 800",
+            "Total Gold Value = 3500",
+            "Dusk and Dawn's base stats are 112. 9 % gold efficient."
           ],
-          "total_gold_value": "3958. 33",
-          "gold_efficiency": "127. 69%",
-          "text": "Gold Value 70 ability power = 1400 20 ability haste = 1000 25% attack speed = 625 350 health = 933. 33 Total Gold Value = 3958. 33 Gold efficiency Dusk and Dawn's base stats are 127. 69 % gold efficient."
+          "total_gold_value": "3500",
+          "gold_efficiency": "112. 9%",
+          "text": "Gold Value 60 ability power = 1200 20 ability haste = 1000 20% attack speed = 500 300 health = 800 Total Gold Value = 3500 Gold efficiency Dusk and Dawn's base stats are 112. 9 % gold efficient."
         }
       },
       "Cost Analysis": [
-        "Gold Value 70 ability power = 1400 20 ability haste = 1000 25% attack speed = 625 350 health = 933. 33 Total Gold Value = 3958. 33 Gold efficiency Dusk and Dawn's base stats are 127. 69 % gold efficient."
+        "Gold Value 60 ability power = 1200 20 ability haste = 1000 20% attack speed = 500 300 health = 800 Total Gold Value = 3500 Gold efficiency Dusk and Dawn's base stats are 112. 9 % gold efficient."
       ],
       "Similar items": [
         "Lich Bane",
@@ -12354,7 +12725,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -12537,7 +12908,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -12684,7 +13055,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -12798,7 +13169,6 @@
         "Umbral Glaive",
         "The Collector",
         "Serpent's Fang",
-        "Opportunity",
         "Profane Hydra",
         "Bastionbreaker"
       ]
@@ -12839,7 +13209,7 @@
       "image_url": "https://wiki.leagueoflegends.com/en-us/images/Endless_Hunger_item.png?cc802",
       "Passive": {
         "rows": [
-          "Unique – Famine : Gain 5 (+ 10% bonus AD) ability haste .",
+          "Unique – Famine : Gain 5 (+ ( 13% / 10% ) bonus AD) ability haste .",
           "Unique – Feast : Scoring a takedown against an enemy champion within 3 seconds of damaging them grants you 15% omnivamp for 8 seconds."
         ]
       },
@@ -12855,7 +13225,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -13025,7 +13395,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -13197,7 +13567,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -13313,7 +13683,9 @@
         "Sundered Sky",
         "Titanic Hydra",
         "Trinity Force",
-        "Overlord's Bloodmail"
+        "Overlord's Bloodmail",
+        "Fiendhunter Bolts",
+        "Zeke's Convergence"
       ]
     },
     "categories": [
@@ -13353,7 +13725,7 @@
       "Passive": {
         "rows": [
           "Unique – Night Vigil : Gain 30 ultimate haste .",
-          "Unique – Opening Barrage : After casting your ultimate ability, your next 3 basic attacks on-attack within 8 seconds gain 50% bonus attack speed and are empowered to critically strike for 「 (80% + 24% ) bonus damage. 」 「 80% total critical damage . 」 If an attack would have already critically struck, it instead critically strikes for 「 (100% + 30% ) bonus damage 」 「 100% total critical damage 」 and deals bonus true damage equal to 15% of the triggering attack's damage pre-mitigation (45 second cooldown)."
+          "Unique – Opening Barrage : After casting your ultimate ability, your next 3 basic attacks on-attack within 8 seconds gain 50% bonus attack speed and are empowered to critically strike for 「 (60% + 24% ) bonus damage. 」 「 80% total critical damage . 」 If an attack would have already critically struck, it instead critically strikes for 「 (100% + 30% ) bonus damage 」 「 100% total critical damage 」 and deals bonus true damage equal to 15% of the triggering attack's damage pre-mitigation (45 second cooldown)."
         ],
         "linked_items": [
           "Infinity Edge",
@@ -13372,7 +13744,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -13479,7 +13851,9 @@
         "Navori Flickerblade",
         "Kraken Slayer",
         "Statikk Shiv",
-        "Yun Tal Wildarrows"
+        "Yun Tal Wildarrows",
+        "Experimental Hexplate",
+        "Zeke's Convergence"
       ]
     },
     "categories": [
@@ -13488,6 +13862,7 @@
       "Critical strike items",
       "Movement items",
       "Marksman items",
+      "Map specific balancing",
       "2026 Annual Cycle item release"
     ]
   },
@@ -13531,7 +13906,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -13698,7 +14073,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -13864,7 +14239,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -14170,7 +14545,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -14333,7 +14708,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -14481,7 +14856,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -14621,7 +14996,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -14764,7 +15139,7 @@
       "image_url": "https://wiki.leagueoflegends.com/en-us/images/Hextech_Rocketbelt_item.png?32609",
       "Active": {
         "rows": [
-          "Unique – Supersonic : Dash 275 units in the target direction, though not through terrain, then unleash an arc of 7 rockets forward which upon collision explode in a 185-radius area. Enemies within 85 units of your dash and ones hit by any rocket's explosion are dealt 100 (+ 10% AP) magic damage , once per cast (40 second cooldown; 1050 rocket range). Supersonic resets the user's basic attack timer."
+          "Unique – Supersonic : Dash 275 units in the target direction, though not through terrain, then unleash an arc of 7 rockets forward which travel up to 1050 units; and upon collision with an enemy or terrain, explode in a 185-radius area. Enemies within 85 units of your dash and ones hit by any rocket's explosion are dealt 100 (+ 10% AP) magic damage , once per cast (40 second cooldown). Supersonic resets the user's basic attack timer."
         ]
       },
       "Limitations": {
@@ -14779,7 +15154,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -14950,7 +15325,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -15133,7 +15508,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -15266,7 +15641,7 @@
       "image_url": "https://wiki.leagueoflegends.com/en-us/images/Hubris_item.png?ffd9f",
       "Passive": {
         "rows": [
-          "Unique – Eminence : Scoring a takedown against an enemy champion within 3 seconds of damaging them generates a permanent stack and grants you 15 (+ 2 per stack) bonus attack damage for 90 seconds."
+          "Unique – Eminence : Scoring a takedown against an enemy champion within 3 seconds of damaging them generates a permanent stack and grants you 12 (+ 3 per stack) bonus attack damage for 90 seconds."
         ]
       },
       "Limitations": {
@@ -15281,7 +15656,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -15298,7 +15673,7 @@
       "Stats": {
         "Base": [
           {
-            "text": "+60 attack damage",
+            "text": "+55 attack damage",
             "raw_stat": "Attack damage",
             "stat": "Attack damage"
           },
@@ -15315,7 +15690,7 @@
         ],
         "Masterwork": [
           {
-            "text": "+60 (+14. 29 ) attack damage",
+            "text": "+55 (+14. 29 ) attack damage",
             "raw_stat": "Attack damage",
             "stat": "Attack damage"
           },
@@ -15332,7 +15707,7 @@
         ],
         "Total": [
           {
-            "text": "+74. 29 attack damage",
+            "text": "+69. 29 attack damage",
             "raw_stat": "Attack damage",
             "stat": "Attack damage"
           },
@@ -15374,22 +15749,22 @@
         },
         "cost_analysis": {
           "entries": [
-            "60 attack damage = 2100",
+            "55 attack damage = 1925",
             "10 ability haste = 500",
             "18 lethality = 540",
-            "Total Gold Value = 3140",
+            "Total Gold Value = 2965",
             "15 attack damage = 525",
             "2 attack damage = 70",
-            "Hubris' base stats are 112. 14 % gold efficient.",
+            "Hubris' base stats are 105. 89 % gold efficient.",
             "Hubris' gold efficiency while Eminence is active increases by 18. 75 % , further increased by 2. 5 % for each stack."
           ],
-          "total_gold_value": "3140",
-          "gold_efficiency": "112. 14%",
-          "text": "Gold Value 60 attack damage = 2100 10 ability haste = 500 18 lethality = 540 Total Gold Value = 3140 Eminence Gold Value 15 attack damage = 525 Eminence Gold Value per Stack 2 attack damage = 70 Gold efficiency Hubris' base stats are 112. 14 % gold efficient. Hubris' gold efficiency while Eminence is active increases by 18. 75 % , further increased by 2. 5 % for each stack."
+          "total_gold_value": "2965",
+          "gold_efficiency": "105. 89%",
+          "text": "Gold Value 55 attack damage = 1925 10 ability haste = 500 18 lethality = 540 Total Gold Value = 2965 Eminence Gold Value 15 attack damage = 525 Eminence Gold Value per Stack 2 attack damage = 70 Gold efficiency Hubris' base stats are 105. 89 % gold efficient. Hubris' gold efficiency while Eminence is active increases by 18. 75 % , further increased by 2. 5 % for each stack."
         }
       },
       "Cost Analysis": [
-        "Gold Value 60 attack damage = 2100 10 ability haste = 500 18 lethality = 540 Total Gold Value = 3140 Eminence Gold Value 15 attack damage = 525 Eminence Gold Value per Stack 2 attack damage = 70 Gold efficiency Hubris' base stats are 112. 14 % gold efficient. Hubris' gold efficiency while Eminence is active increases by 18. 75 % , further increased by 2. 5 % for each stack."
+        "Gold Value 55 attack damage = 1925 10 ability haste = 500 18 lethality = 540 Total Gold Value = 2965 Eminence Gold Value 15 attack damage = 525 Eminence Gold Value per Stack 2 attack damage = 70 Gold efficiency Hubris' base stats are 105. 89 % gold efficient. Hubris' gold efficiency while Eminence is active increases by 18. 75 % , further increased by 2. 5 % for each stack."
       ],
       "Similar items": [
         "Edge of Night",
@@ -15399,7 +15774,6 @@
         "Umbral Glaive",
         "The Collector",
         "Serpent's Fang",
-        "Opportunity",
         "Profane Hydra",
         "Bastionbreaker"
       ]
@@ -15454,7 +15828,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -15621,7 +15995,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -15783,7 +16157,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -15922,7 +16296,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -16085,7 +16459,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -16242,7 +16616,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -16404,7 +16778,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -16568,7 +16942,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -16691,7 +17065,6 @@
       ],
       "Similar items": [
         "Locket of the Iron Solari",
-        "Trailblazer",
         "Bandlepipes",
         "Zeke's Convergence"
       ]
@@ -16749,7 +17122,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -16924,7 +17297,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -17067,7 +17440,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -17234,7 +17607,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -17351,8 +17724,7 @@
       "Similar items": [
         "Zeke's Convergence",
         "Bandlepipes",
-        "Knight's Vow",
-        "Trailblazer"
+        "Knight's Vow"
       ]
     },
     "categories": [
@@ -17406,7 +17778,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -17567,7 +17939,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -17726,7 +18098,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -17891,7 +18263,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -18022,7 +18394,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -18315,7 +18687,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -18480,7 +18852,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -18663,7 +19035,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -18849,7 +19221,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -19010,7 +19382,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -19175,7 +19547,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -19344,7 +19716,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -19512,7 +19884,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Menu": {
@@ -19633,158 +20005,6 @@
       "Map specific balancing"
     ]
   },
-  "Opportunity": {
-    "name": "Opportunity",
-    "type": "Legendary items",
-    "stats": [
-      "Attack damage",
-      "Lethality"
-    ],
-    "game_modes": [
-      "aram",
-      "classic sr 5v5",
-      "FGM",
-      "FGM"
-    ],
-    "item_url": "https://wiki.leagueoflegends.com/en-us/Opportunity",
-    "img_path": "item_images/opportunity.png",
-    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Opportunity_item.png/40px-Opportunity_item.png?9c86f",
-    "summary": "Opportunity is a legendary item in League of Legends .",
-    "page_title": "Opportunity | League of Legends Wiki",
-    "infobox": {
-      "title": "Opportunity",
-      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Opportunity_item.png?9c86f",
-      "Passive": {
-        "rows": [
-          "Unique – Preparation : After being out-of-combat with enemy champions for 8 seconds, gain ( 11 / 5 ) lethality . This bonus remains for 3 seconds after dealing damage to an enemy champion.",
-          "Unique – Extraction : Scoring a takedown against an enemy champion within 3 seconds of damaging them grants you 200 bonus movement speed that decays over 1. 5 seconds."
-        ]
-      },
-      "Limitations": {
-        "rows": [
-          "Limited to 1 Opportunity ."
-        ]
-      },
-      "Recipe": {
-        "Cost": "2700",
-        "Sell": "1890",
-        "ID": "6701"
-      },
-      "Availability": [
-        "SR 5v5",
-        "HA ARAM",
-        "Nexus Blitz",
-        "Arena"
-      ],
-      "Menu": {
-        "rows": [
-          "Assassin Attack Damage Armor Penetration Movement"
-        ]
-      },
-      "Keywords": {
-        "rows": [
-          "lethality"
-        ]
-      },
-      "Stats": {
-        "Base": [
-          {
-            "text": "+55 attack damage",
-            "raw_stat": "Attack damage",
-            "stat": "Attack damage"
-          },
-          {
-            "text": "+18 lethality",
-            "raw_stat": "Lethality",
-            "stat": "Lethality"
-          }
-        ],
-        "Masterwork": [
-          {
-            "text": "+55 (+28. 57 ) attack damage",
-            "raw_stat": "Attack damage",
-            "stat": "Attack damage"
-          },
-          {
-            "text": "+18 lethality",
-            "raw_stat": "Lethality",
-            "stat": "Lethality"
-          }
-        ],
-        "Total": [
-          {
-            "text": "+83. 57 attack damage",
-            "raw_stat": "Attack damage",
-            "stat": "Attack damage"
-          },
-          {
-            "text": "+18 lethality",
-            "raw_stat": "Lethality",
-            "stat": "Lethality"
-          }
-        ]
-      }
-    },
-    "body_sections": {
-      "Recipe": {
-        "table": {
-          "text": "Opportunity 2700 ( 475 ) Pickaxe 875 Serrated Dirk 1000 ( 300 ) Long Sword 350 Long Sword 350 Long Sword 350",
-          "items": [
-            "Opportunity",
-            "Opportunity",
-            "Pickaxe",
-            "Pickaxe",
-            "Serrated Dirk",
-            "Serrated Dirk",
-            "Long Sword",
-            "Long Sword",
-            "Long Sword",
-            "Long Sword",
-            "Long Sword",
-            "Long Sword"
-          ]
-        },
-        "cost_analysis": {
-          "entries": [
-            "55 attack damage = 1925",
-            "18 lethality = 540",
-            "Total Gold Value = 2465",
-            "( 11 / 5 ) lethality = ( 330 / 150 ) Total Gold Value = ( 2795 / 2615 )",
-            "Total Gold Value = ( 2795 / 2615 )",
-            "Opportunity's base stats are 91. 3 % gold efficient.",
-            "While Preparation is active, Opportunity becomes ( 103. 52 % / 96. 85 % ) gold efficient."
-          ],
-          "total_gold_value": "",
-          "gold_efficiency": "103. 52%",
-          "text": "Gold Value 55 attack damage = 1925 18 lethality = 540 Total Gold Value = 2465 Preparation Gold Value ( 11 / 5 ) lethality = ( 330 / 150 ) Total Gold Value = ( 2795 / 2615 ) Gold efficiency Opportunity's base stats are 91. 3 % gold efficient. While Preparation is active, Opportunity becomes ( 103. 52 % / 96. 85 % ) gold efficient."
-        }
-      },
-      "Cost Analysis": [
-        "Gold Value 55 attack damage = 1925 18 lethality = 540 Total Gold Value = 2465 Preparation Gold Value ( 11 / 5 ) lethality = ( 330 / 150 ) Total Gold Value = ( 2795 / 2615 ) Gold efficiency Opportunity's base stats are 91. 3 % gold efficient. While Preparation is active, Opportunity becomes ( 103. 52 % / 96. 85 % ) gold efficient."
-      ],
-      "Similar items": [
-        "Edge of Night",
-        "Axiom Arc",
-        "Hubris",
-        "Voltaic Cyclosword",
-        "Youmuu's Ghostblade",
-        "Umbral Glaive",
-        "The Collector",
-        "Serpent's Fang",
-        "Profane Hydra",
-        "Bastionbreaker"
-      ]
-    },
-    "categories": [
-      "Legendary items",
-      "Attack damage items",
-      "Lethality items",
-      "Movement items",
-      "Assassin items",
-      "Map specific balancing",
-      "Season 2024 item release"
-    ]
-  },
   "Overlord's Bloodmail": {
     "name": "Overlord's Bloodmail",
     "type": "Legendary items",
@@ -19824,7 +20044,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -19973,7 +20193,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -20120,7 +20340,7 @@
       "image_url": "https://wiki.leagueoflegends.com/en-us/images/Profane_Hydra_item.png?fe7b8",
       "Active": {
         "rows": [
-          "Unique – Heretical Cleave : Deal 80% AD physical damage to enemies in a 450 radius (10 second cooldown)."
+          "Unique – Heretical Cleave : Deal 80% AD physical damage to enemies in a 450 radius in front of you (10 second cooldown)."
         ]
       },
       "Passive": {
@@ -20140,7 +20360,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -20257,7 +20477,6 @@
         "Umbral Glaive",
         "The Collector",
         "Serpent's Fang",
-        "Opportunity",
         "Bastionbreaker"
       ]
     },
@@ -20310,7 +20529,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -20407,6 +20626,7 @@
       "Ability haste items",
       "Health items",
       "Tank items",
+      "Map specific balancing",
       "2026 Annual Cycle item release"
     ]
   },
@@ -20447,7 +20667,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -20574,7 +20794,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -20715,7 +20935,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -20866,7 +21086,7 @@
       "image_url": "https://wiki.leagueoflegends.com/en-us/images/Ravenous_Hydra_item.png?283cd",
       "Active": {
         "rows": [
-          "Unique – Ravenous Crescent : Deal 80% AD physical damage to enemies within a 450 radius in front of you. This damage benefits from life steal at 100% effectiveness (10 second cooldown)."
+          "Unique – Ravenous Crescent : Deal 80% AD physical damage to enemies within a 450 radius in front of you . This damage benefits from life steal at 100% effectiveness (10 second cooldown)."
         ]
       },
       "Passive": {
@@ -20886,7 +21106,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -21057,7 +21277,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -21240,7 +21460,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -21413,7 +21633,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -21588,7 +21808,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -21747,7 +21967,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -21891,7 +22111,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -22060,7 +22280,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -22153,7 +22373,6 @@
         "Youmuu's Ghostblade",
         "Umbral Glaive",
         "The Collector",
-        "Opportunity",
         "Profane Hydra",
         "Bastionbreaker"
       ]
@@ -22207,7 +22426,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -22371,7 +22590,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -22510,7 +22729,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -22682,8 +22901,7 @@
       },
       "Passive": {
         "rows": [
-          "Unique – Going Sledding : Slowing or immobilizing an enemy champion causes you and the most wounded allied champion within 1500 units to gain 20% bonus movement speed decaying over 2. 5 seconds and 50 – 230 (based on your level) bonus health for 2. 5 seconds (30 second cooldown).",
-          "Unique: Receives diminishing gold from excessive minion kills."
+          "Unique – Going Sledding : Slowing or immobilizing an enemy champion causes you and the most wounded allied champion within 1500 units to gain 20% bonus movement speed decaying over 2. 5 seconds and 50 – 230 (based on your level) bonus health for 2. 5 seconds (30 second cooldown)."
         ]
       },
       "Limitations": {
@@ -22826,7 +23044,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -22971,7 +23189,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -23140,7 +23358,7 @@
       "image_url": "https://wiki.leagueoflegends.com/en-us/images/Staff_of_Flowing_Water_item.png?ee424",
       "Passive": {
         "rows": [
-          "Unique – Rapids : Healing or shielding allied champions ( excluding yourself ) grants you and them 45 ability power for 6 seconds."
+          "Unique – Rapids : Healing or shielding allied champions ( excluding yourself ) grants you and them 40 ability power and 15 ability haste for 6 seconds."
         ]
       },
       "Limitations": {
@@ -23155,7 +23373,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -23177,7 +23395,7 @@
             "stat": "Ability power"
           },
           {
-            "text": "+15 ability haste",
+            "text": "+10 ability haste",
             "raw_stat": "Ability haste",
             "stat": "Ability haste"
           },
@@ -23199,7 +23417,7 @@
             "stat": "Ability power"
           },
           {
-            "text": "+15 (+16) ability haste",
+            "text": "+10 (+16) ability haste",
             "raw_stat": "Ability haste",
             "stat": "Ability haste"
           },
@@ -23221,7 +23439,7 @@
             "stat": "Ability power"
           },
           {
-            "text": "+31 ability haste",
+            "text": "+26 ability haste",
             "raw_stat": "Ability haste",
             "stat": "Ability haste"
           },
@@ -23260,24 +23478,25 @@
         "cost_analysis": {
           "entries": [
             "35 ability power = 700",
-            "15 ability haste = 750",
+            "10 ability haste = 500",
             "125% base mana regeneration = 500",
             "10% heal and shield power = 500",
-            "Total Gold Value = 2450",
-            "45 ability power = 900 Gold Value = 900 Total Gold Value (1 ally + caster buffed) = 4250",
-            "Gold Value = 900",
-            "Total Gold Value (1 ally + caster buffed) = 4250",
-            "Staff of Flowing Water's base stats are 108. 89 % gold efficient.",
-            "Staff of Flowing Water becomes 188. 89 % gold efficient if a single ally (and the caster) is buffed by Rapids .",
-            "Staff of Flowing Water becomes 308. 89 % gold efficient if four allies (and the caster) are buffed by Rapids ."
+            "Total Gold Value = 2200",
+            "40 ability power = 900",
+            "15 ability haste = 750 Gold Value = 1550 Total Gold Value (1 ally + caster buffed) = 5300",
+            "Gold Value = 1550",
+            "Total Gold Value (1 ally + caster buffed) = 5300",
+            "Staff of Flowing Water's base stats are 97. 78 % gold efficient.",
+            "Staff of Flowing Water becomes 235. 56 % gold efficient if a single ally (and the caster) is buffed by Rapids .",
+            "Staff of Flowing Water becomes 442. 22 % gold efficient if four allies (and the caster) are buffed by Rapids ."
           ],
-          "total_gold_value": "4250",
-          "gold_efficiency": "308. 89%",
-          "text": "Gold Value 35 ability power = 700 15 ability haste = 750 125% base mana regeneration = 500 10% heal and shield power = 500 Total Gold Value = 2450 Rapids Ally Buff Gold Value 45 ability power = 900 Gold Value = 900 Total Gold Value (1 ally + caster buffed) = 4250 Gold efficiency Staff of Flowing Water's base stats are 108. 89 % gold efficient. Staff of Flowing Water becomes 188. 89 % gold efficient if a single ally (and the caster) is buffed by Rapids . Staff of Flowing Water becomes 308. 89 % gold efficient if four allies (and the caster) are buffed by Rapids ."
+          "total_gold_value": "5300",
+          "gold_efficiency": "442. 22%",
+          "text": "Gold Value 35 ability power = 700 10 ability haste = 500 125% base mana regeneration = 500 10% heal and shield power = 500 Total Gold Value = 2200 Rapids Ally Buff Gold Value 40 ability power = 900 15 ability haste = 750 Gold Value = 1550 Total Gold Value (1 ally + caster buffed) = 5300 Gold efficiency Staff of Flowing Water's base stats are 97. 78 % gold efficient. Staff of Flowing Water becomes 235. 56 % gold efficient if a single ally (and the caster) is buffed by Rapids . Staff of Flowing Water becomes 442. 22 % gold efficient if four allies (and the caster) are buffed by Rapids ."
         }
       },
       "Cost Analysis": [
-        "Gold Value 35 ability power = 700 15 ability haste = 750 125% base mana regeneration = 500 10% heal and shield power = 500 Total Gold Value = 2450 Rapids Ally Buff Gold Value 45 ability power = 900 Gold Value = 900 Total Gold Value (1 ally + caster buffed) = 4250 Gold efficiency Staff of Flowing Water's base stats are 108. 89 % gold efficient. Staff of Flowing Water becomes 188. 89 % gold efficient if a single ally (and the caster) is buffed by Rapids . Staff of Flowing Water becomes 308. 89 % gold efficient if four allies (and the caster) are buffed by Rapids ."
+        "Gold Value 35 ability power = 700 10 ability haste = 500 125% base mana regeneration = 500 10% heal and shield power = 500 Total Gold Value = 2200 Rapids Ally Buff Gold Value 40 ability power = 900 15 ability haste = 750 Gold Value = 1550 Total Gold Value (1 ally + caster buffed) = 5300 Gold efficiency Staff of Flowing Water's base stats are 97. 78 % gold efficient. Staff of Flowing Water becomes 235. 56 % gold efficient if a single ally (and the caster) is buffed by Rapids . Staff of Flowing Water becomes 442. 22 % gold efficient if four allies (and the caster) are buffed by Rapids ."
       ],
       "Similar items": [
         "Ardent Censer",
@@ -23307,6 +23526,7 @@
     "type": "Legendary items",
     "stats": [
       "Attack damage",
+      "Ability power",
       "Attack speed",
       "Percentage movement speed"
     ],
@@ -23326,8 +23546,9 @@
       "image_url": "https://wiki.leagueoflegends.com/en-us/images/Statikk_Shiv_item.png?714b7",
       "Passive": {
         "rows": [
-          "Unique – Electrospark : Your next 3 basic attacks on-hit within 8 seconds are empowered to deal 60 bonus magic damage , increased to 85 against non-champions. This bounces to the closest target within 500 units, repeating from the new target to strike up to 5 targets ( 25 – 10 (based on level) second cooldown, starts after using the first empowered attack).",
-          "Unique – Electroshock : Scoring a takedown against an enemy champion within 3 seconds of damaging them resets Electrospark's cooldown."
+          "Unique – Energized : Moving and basic attacking generates Energize stacks, up to 100.",
+          "Unique – Electroshock : Basic attacks generate 9 bonus Energize stacks, for a total of 15 stacks per attack.",
+          "Unique – Electrospark : When fully Energized , your next basic attack on-hit is empowered to form chain lightning, dealing 60 bonus magic damage , increased to 90 against non-champions. This bounces to the closest target within 500 units, repeating from the new target to strike up to 4 / 5 / 6 / 7 / 8 (based on level) targets, dealing the same damage and applying on-hit effects to secondary targets hit."
         ]
       },
       "Limitations": {
@@ -23336,27 +23557,32 @@
         ]
       },
       "Recipe": {
-        "Cost": "2700",
-        "Sell": "1890",
+        "Cost": "3000",
+        "Sell": "2100",
         "ID": "3087"
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
       "Menu": {
         "rows": [
-          "Marksman Attack Damage Attack Speed On-Hit Effects Movement"
+          "Marksman Attack Damage Attack Speed On-Hit Effects Ability Power Movement"
         ]
       },
       "Stats": {
         "Base": [
           {
-            "text": "+45 attack damage",
+            "text": "+40 attack damage",
             "raw_stat": "Attack damage",
             "stat": "Attack damage"
+          },
+          {
+            "text": "+45 ability power",
+            "raw_stat": "Ability power",
+            "stat": "Ability power"
           },
           {
             "text": "+30% attack speed",
@@ -23371,12 +23597,17 @@
         ],
         "Masterwork": [
           {
-            "text": "+45 (+14. 29 ) attack damage",
+            "text": "+40 (+9. 52 ) attack damage",
             "raw_stat": "Attack damage",
             "stat": "Attack damage"
           },
           {
-            "text": "+30% (+16. 67 %) attack speed",
+            "text": "+45 (+16. 67 ) ability power",
+            "raw_stat": "Ability power",
+            "stat": "Ability power"
+          },
+          {
+            "text": "+30% (+11. 11 %) attack speed",
             "raw_stat": "Attack speed",
             "stat": "Attack speed"
           },
@@ -23388,12 +23619,17 @@
         ],
         "Total": [
           {
-            "text": "+59. 29 attack damage",
+            "text": "+49. 52 attack damage",
             "raw_stat": "Attack damage",
             "stat": "Attack damage"
           },
           {
-            "text": "+46. 67 % attack speed",
+            "text": "+61. 67 ability power",
+            "raw_stat": "Ability power",
+            "stat": "Ability power"
+          },
+          {
+            "text": "+41. 11 % attack speed",
             "raw_stat": "Attack speed",
             "stat": "Attack speed"
           },
@@ -23408,7 +23644,7 @@
     "body_sections": {
       "Recipe": {
         "table": {
-          "text": "Statikk Shiv 2700 ( 450 ) Scout's Slingshot 600 ( 100 ) Dagger 250 Dagger 250 Rectrix 775 ( 425 ) Long Sword 350 Pickaxe 875",
+          "text": "Statikk Shiv 3000 ( 625 ) Scout's Slingshot 600 ( 100 ) Dagger 250 Dagger 250 Pickaxe 875 Aether Wisp 900 ( 500 ) Amplifying Tome 400",
           "items": [
             "Statikk Shiv",
             "Statikk Shiv",
@@ -23418,29 +23654,30 @@
             "Dagger",
             "Dagger",
             "Dagger",
-            "Rectrix",
-            "Rectrix",
-            "Long Sword",
-            "Long Sword",
             "Pickaxe",
-            "Pickaxe"
+            "Pickaxe",
+            "Aether Wisp",
+            "Aether Wisp",
+            "Amplifying Tome",
+            "Amplifying Tome"
           ]
         },
         "cost_analysis": {
           "entries": [
-            "45 attack damage = 1575",
+            "45 ability power = 900",
+            "40 attack damage = 1400",
             "30% attack speed = 750",
             "4% movement speed = 260. 42",
-            "Total Gold Value = 2585. 42",
-            "Statikk Shiv's base stats are 95. 76 % gold efficient."
+            "Total Gold Value = 3310. 42",
+            "Statikk Shiv's base stats are 110. 35 % gold efficient."
           ],
-          "total_gold_value": "2585. 42",
-          "gold_efficiency": "95. 76%",
-          "text": "Gold Value 45 attack damage = 1575 30% attack speed = 750 4% movement speed = 260. 42 Total Gold Value = 2585. 42 Gold Value Gold efficiency Statikk Shiv's base stats are 95. 76 % gold efficient."
+          "total_gold_value": "3310. 42",
+          "gold_efficiency": "110. 35%",
+          "text": "Gold Value 45 ability power = 900 40 attack damage = 1400 30% attack speed = 750 4% movement speed = 260. 42 Total Gold Value = 3310. 42 Gold Value Gold efficiency Statikk Shiv's base stats are 110. 35 % gold efficient."
         }
       },
       "Cost Analysis": [
-        "Gold Value 45 attack damage = 1575 30% attack speed = 750 4% movement speed = 260. 42 Total Gold Value = 2585. 42 Gold Value Gold efficiency Statikk Shiv's base stats are 95. 76 % gold efficient."
+        "Gold Value 45 ability power = 900 40 attack damage = 1400 30% attack speed = 750 4% movement speed = 260. 42 Total Gold Value = 3310. 42 Gold Value Gold efficiency Statikk Shiv's base stats are 110. 35 % gold efficient."
       ],
       "Similar items": [
         "Kraken Slayer",
@@ -23456,6 +23693,7 @@
     "categories": [
       "Legendary items",
       "Attack damage items",
+      "Ability power items",
       "Attack speed items",
       "Movement items",
       "On-hit effect items",
@@ -23503,7 +23741,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -23664,7 +23902,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -23830,7 +24068,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -23972,7 +24210,7 @@
       "image_url": "https://wiki.leagueoflegends.com/en-us/images/Stridebreaker_item.png?7ad27",
       "Active": {
         "rows": [
-          "Unique – Breaking Shockwave : Deal 80% AD physical damage to enemies in a 450 radius centered around you and slow them by 35% for 3 seconds. For each champion hit, gain 35% bonus movement speed decaying over 3 seconds. Can move while casting (15 second cooldown)."
+          "Unique – Breaking Shockwave : Deal 80% AD physical damage to enemies within a 450 radius in front of you and slow them by 35% for 3 seconds. For each champion hit, gain 35% bonus movement speed decaying over 3 seconds. Can move while casting (15 second cooldown)."
         ]
       },
       "Passive": {
@@ -23992,7 +24230,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -24169,7 +24407,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -24337,7 +24575,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -24502,7 +24740,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -24682,7 +24920,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -24797,7 +25035,6 @@
         "Youmuu's Ghostblade",
         "Umbral Glaive",
         "Serpent's Fang",
-        "Opportunity",
         "Profane Hydra",
         "Bastionbreaker"
       ]
@@ -24852,7 +25089,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -25005,7 +25242,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -25127,164 +25364,6 @@
       "Map specific balancing"
     ]
   },
-  "Trailblazer": {
-    "name": "Trailblazer",
-    "type": "Legendary items",
-    "stats": [
-      "Armor",
-      "Health",
-      "Percentage movement speed"
-    ],
-    "game_modes": [
-      "aram",
-      "classic sr 5v5",
-      "FGM",
-      "FGM"
-    ],
-    "item_url": "https://wiki.leagueoflegends.com/en-us/Trailblazer",
-    "img_path": "item_images/trailblazer.png",
-    "image_url": "https://wiki.leagueoflegends.com/en-us/images/thumb/Trailblazer_item.png/40px-Trailblazer_item.png?40a32",
-    "summary": "Trailblazer is a legendary item in League of Legends .",
-    "page_title": "Trailblazer | League of Legends Wiki",
-    "infobox": {
-      "title": "Trailblazer",
-      "image_url": "https://wiki.leagueoflegends.com/en-us/images/Trailblazer_item.png?40a32",
-      "Passive": {
-        "rows": [
-          "Unique – Lead the Way : While moving, generate 7 stacks of Momentum every 0. 25 seconds, granting up to 20 bonus movement speed at 100 stacks after 3. 75 seconds of moving. At maximum stacks, you leave behind a path briefly that grants 15% of your total movement speed as bonus movement speed to allied champions within. Basic attacks consume all stacks. If you are melee and at maximum stacks, your next basic attack slows the target by 50% for 1 second."
-        ]
-      },
-      "Limitations": {
-        "rows": [
-          "Limited to 1 Momentum item. Ranged champions do not apply the slow."
-        ]
-      },
-      "Recipe": {
-        "Cost": "2400",
-        "Sell": "1680",
-        "ID": "3002"
-      },
-      "Availability": [
-        "SR 5v5",
-        "HA ARAM",
-        "Nexus Blitz",
-        "Arena"
-      ],
-      "Menu": {
-        "rows": [
-          "Tank Support Health & Regeneration Armor Movement"
-        ]
-      },
-      "Stats": {
-        "Base": [
-          {
-            "text": "+40 armor",
-            "raw_stat": "Armor",
-            "stat": "Armor"
-          },
-          {
-            "text": "+250 health",
-            "raw_stat": "Health",
-            "stat": "Health"
-          },
-          {
-            "text": "+4% movement speed",
-            "raw_stat": "Movement speed",
-            "stat": "Percentage movement speed"
-          }
-        ],
-        "Masterwork": [
-          {
-            "text": "+40 (+25) armor",
-            "raw_stat": "Armor",
-            "stat": "Armor"
-          },
-          {
-            "text": "+250 (+185) health",
-            "raw_stat": "Health",
-            "stat": "Health"
-          },
-          {
-            "text": "+4% movement speed",
-            "raw_stat": "Movement speed",
-            "stat": "Percentage movement speed"
-          }
-        ],
-        "Total": [
-          {
-            "text": "+65 armor",
-            "raw_stat": "Armor",
-            "stat": "Armor"
-          },
-          {
-            "text": "+435 health",
-            "raw_stat": "Health",
-            "stat": "Health"
-          },
-          {
-            "text": "+4% movement speed",
-            "raw_stat": "Movement speed",
-            "stat": "Percentage movement speed"
-          }
-        ]
-      }
-    },
-    "body_sections": {
-      "Recipe": {
-        "table": {
-          "text": "Trailblazer 2400 ( 800 ) Winged Moonplate 800 ( 400 ) Ruby Crystal 400 Chain Vest 800 ( 500 ) Cloth Armor 300",
-          "items": [
-            "Trailblazer",
-            "Trailblazer",
-            "Winged Moonplate",
-            "Winged Moonplate",
-            "Ruby Crystal",
-            "Ruby Crystal",
-            "Chain Vest",
-            "Chain Vest",
-            "Cloth Armor",
-            "Cloth Armor"
-          ]
-        },
-        "cost_analysis": {
-          "entries": [
-            "250 health = 666. 67",
-            "40 armor = 800",
-            "4% movement speed = 260. 42",
-            "Total Gold Value = 1727. 09",
-            "20 flat movement speed = 240 Total Gold Value = 1967. 09",
-            "Total Gold Value = 1967. 09",
-            "Trailblazer's base stats are 71. 96 % gold efficient.",
-            "Trailblazer becomes 81. 96 % gold efficient at maximum Momentum stacks."
-          ],
-          "total_gold_value": "1967. 09",
-          "gold_efficiency": "81. 96%",
-          "text": "Gold Value 250 health = 666. 67 40 armor = 800 4% movement speed = 260. 42 Total Gold Value = 1727. 09 Gold Value of maximum Momentum passive 20 flat movement speed = 240 Total Gold Value = 1967. 09 Gold efficiency Trailblazer's base stats are 71. 96 % gold efficient. Trailblazer becomes 81. 96 % gold efficient at maximum Momentum stacks."
-        }
-      },
-      "Cost Analysis": [
-        "Gold Value 250 health = 666. 67 40 armor = 800 4% movement speed = 260. 42 Total Gold Value = 1727. 09 Gold Value of maximum Momentum passive 20 flat movement speed = 240 Total Gold Value = 1967. 09 Gold efficiency Trailblazer's base stats are 71. 96 % gold efficient. Trailblazer becomes 81. 96 % gold efficient at maximum Momentum stacks."
-      ],
-      "Similar items": [
-        "Dead Man's Plate",
-        "Knight's Vow",
-        "Locket of the Iron Solari",
-        "Zeke's Convergence",
-        "Bandlepipes",
-        "Elixir of Iron"
-      ]
-    },
-    "categories": [
-      "Legendary items",
-      "Armor items",
-      "Health items",
-      "Movement items",
-      "Tank items",
-      "Support items",
-      "Map specific balancing",
-      "Season 2024 item release"
-    ]
-  },
   "Trinity Force": {
     "name": "Trinity Force",
     "type": "Legendary items",
@@ -25326,7 +25405,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -25525,7 +25604,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Menu": {
@@ -25639,7 +25718,6 @@
         "Youmuu's Ghostblade",
         "The Collector",
         "Serpent's Fang",
-        "Opportunity",
         "Profane Hydra",
         "Bastionbreaker"
       ]
@@ -25693,7 +25771,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -25846,7 +25924,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -25963,8 +26041,8 @@
       "Passive": {
         "rows": [
           "Unique – Energized : Moving and basic attacking generates Energize stacks, up to 100.",
-          "Unique – Galvanize : Energized stack generation is increased by 75% for distance travelled from dashes , lunges and blinks , as well as while moving in stealth .",
-          "Unique – Firmament : When fully Energized , your next basic attack deals 100 bonus physical damage on-hit and slows the target by ( 99% / 20% ) for 0. 75 seconds."
+          "Unique – Galvanize : Dealing damage with an ability triggers the effects of Energized attacks if they are ready.",
+          "Unique – Firmament : When fully Energized , your next basic attack grants you ( 15 / 12 ) lethality for 4 seconds and deals bonus physical damage equal to ( 9% / 7% ) of the target's current health , capped at 200 against non-champions."
         ]
       },
       "Limitations": {
@@ -25973,13 +26051,13 @@
         ]
       },
       "Recipe": {
-        "Cost": "3000",
-        "Sell": "2100",
+        "Cost": "2900",
+        "Sell": "2030",
         "ID": "6699"
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -26006,7 +26084,7 @@
             "stat": "Ability haste"
           },
           {
-            "text": "+18 lethality",
+            "text": "+10 lethality",
             "raw_stat": "Lethality",
             "stat": "Lethality"
           }
@@ -26023,7 +26101,7 @@
             "stat": "Ability haste"
           },
           {
-            "text": "+18 lethality",
+            "text": "+10 lethality",
             "raw_stat": "Lethality",
             "stat": "Lethality"
           }
@@ -26040,7 +26118,7 @@
             "stat": "Ability haste"
           },
           {
-            "text": "+18 lethality",
+            "text": "+10 lethality",
             "raw_stat": "Lethality",
             "stat": "Lethality"
           }
@@ -26050,7 +26128,7 @@
     "body_sections": {
       "Recipe": {
         "table": {
-          "text": "Voltaic Cyclosword 3000 ( 963 ) The Brutalizer 1337 ( 212 ) Glowing Mote 250 Pickaxe 875 Long Sword 350 Long Sword 350",
+          "text": "Voltaic Cyclosword 2900 ( 863 ) The Brutalizer 1337 ( 212 ) Glowing Mote 250 Pickaxe 875 Long Sword 350 Long Sword 350",
           "items": [
             "Voltaic Cyclosword",
             "Voltaic Cyclosword",
@@ -26070,17 +26148,17 @@
           "entries": [
             "55 attack damage = 1925",
             "10 ability haste = 500",
-            "18 lethality = 540",
-            "Total Gold Value = 2965",
-            "Voltaic Cyclosword's base stats are 98. 83 % gold efficient."
+            "10 lethality = 300",
+            "Total Gold Value = 2725",
+            "Voltaic Cyclosword's base stats are 93. 97 % gold efficient."
           ],
-          "total_gold_value": "2965",
-          "gold_efficiency": "98. 83%",
-          "text": "Gold Value 55 attack damage = 1925 10 ability haste = 500 18 lethality = 540 Total Gold Value = 2965 Gold efficiency Voltaic Cyclosword's base stats are 98. 83 % gold efficient."
+          "total_gold_value": "2725",
+          "gold_efficiency": "93. 97%",
+          "text": "Gold Value 55 attack damage = 1925 10 ability haste = 500 10 lethality = 300 Total Gold Value = 2725 Gold efficiency Voltaic Cyclosword's base stats are 93. 97 % gold efficient."
         }
       },
       "Cost Analysis": [
-        "Gold Value 55 attack damage = 1925 10 ability haste = 500 18 lethality = 540 Total Gold Value = 2965 Gold efficiency Voltaic Cyclosword's base stats are 98. 83 % gold efficient."
+        "Gold Value 55 attack damage = 1925 10 ability haste = 500 10 lethality = 300 Total Gold Value = 2725 Gold efficiency Voltaic Cyclosword's base stats are 93. 97 % gold efficient."
       ],
       "Similar items": [
         "Edge of Night",
@@ -26090,7 +26168,6 @@
         "Umbral Glaive",
         "The Collector",
         "Serpent's Fang",
-        "Opportunity",
         "Profane Hydra",
         "Bastionbreaker"
       ]
@@ -26144,7 +26221,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz"
       ],
       "Menu": {
@@ -26302,7 +26379,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -26488,7 +26565,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -26620,7 +26697,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -26790,7 +26867,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -26908,7 +26985,6 @@
         "The Collector",
         "Umbral Glaive",
         "Serpent's Fang",
-        "Opportunity",
         "Profane Hydra",
         "Bastionbreaker"
       ]
@@ -26963,7 +27039,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -27122,8 +27198,7 @@
       },
       "Passive": {
         "rows": [
-          "Unique – Void Explosion : Dealing ability damage to an enemy champion creates an explosion at their location after a 0. 5 -second delay, dealing 10 (+ 15% AP) (+ 3% of each target's maximum health) magic damage to enemies within the area, capped at 300 against monsters (10 second cooldown).",
-          "Unique: Receives diminishing gold from excessive minion kills."
+          "Unique – Void Explosion : Dealing ability damage to an enemy champion creates an explosion at their location after a 0. 5 -second delay, dealing 10 (+ 15% AP) (+ 3% of each target's maximum health) magic damage to enemies within the area, capped at 300 against monsters (10 second cooldown)."
         ]
       },
       "Limitations": {
@@ -27268,7 +27343,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
@@ -27391,7 +27466,8 @@
         "Locket of the Iron Solari",
         "Bandlepipes",
         "Knight's Vow",
-        "Trailblazer"
+        "Experimental Hexplate",
+        "Fiendhunter Bolts"
       ]
     },
     "categories": [
@@ -27445,7 +27521,7 @@
       },
       "Availability": [
         "SR 5v5",
-        "HA ARAM",
+        "ARAM",
         "Nexus Blitz",
         "Arena"
       ],
